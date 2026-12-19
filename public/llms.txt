@@ -51,7 +51,7 @@ mentors and managers are trained to run sessions and steer the platform, the fir
 sessions are run together; (5) follow-up: skills tracking, regular check-ins,
 procedure updates and new bricks as needs grow. Deliverables belong to the client.
 
-Packaged trainings by topic (support and team training always included, priced on
+Support solutions by topic (support and team training always included, priced on
 quote according to the facilities, number of modules and sites). Each topic has its
 own page listing the challenges, the pack content, the tools involved and the client
 references:
@@ -68,6 +68,7 @@ references:
   traceability for audits.
 - Communication (https://wisetwin.eu/fr/themes/communication): virtual tours,
   interactive map of sites and projects, 3D and video for the employer brand.
+  Chosen by Aluminium Dunkerque and Écosystème D.
 - Site program (the whole site, over time): several packs combined and rolled out in
   stages, with the platform to track skills and regular follow-up. Chosen by AFPA.
 Bricks can be added or removed at any time; the price follows.
@@ -131,7 +132,7 @@ Three units; the team assembles on the fly around each project:
 ## Key pages
 
 - [Home (FR)](https://wisetwin.eu/fr): positioning, tools, support method, packs by
-  topic, references, team, contact
+  topic, team, contact
 - Topic pages (FR): [Safety](https://wisetwin.eu/fr/themes/securite),
   [Maintenance](https://wisetwin.eu/fr/themes/maintenance),
   [Production & process](https://wisetwin.eu/fr/themes/production),

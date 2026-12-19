@@ -3,25 +3,21 @@
 import { useState } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { Link } from "@/i18n/navigation";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { cn } from "@/lib/utils";
-import { themeHref, type Reference, type TestimonialVideos } from "@/lib/themes";
-import { ArrowRight, Play } from "lucide-react";
+import type { Reference, TestimonialVideos } from "@/lib/themes";
+import { Play } from "lucide-react";
 
-// Carte d'une référence client : logo, pack choisi et, si le fichier existe dans
+// Carte d'une référence client : logo et, si le fichier existe dans
 // public/videos/temoignages/, le témoignage vidéo (ouvert dans une modale).
 export function ReferenceCard({
 	reference,
 	videos,
-	showPacks = true,
 }: {
 	reference: Reference;
 	videos: TestimonialVideos;
-	showPacks?: boolean;
 }) {
 	const t = useTranslations("references");
-	const tPacks = useTranslations("method.packages.items");
 	const [open, setOpen] = useState(false);
 	const video = videos[reference.id];
 
@@ -62,23 +58,6 @@ export function ReferenceCard({
 						)}
 					/>
 				</div>
-				{showPacks && (
-					<div className="mt-5">
-						<p className="text-xs uppercase tracking-[0.15em] text-muted-foreground mb-2">{t("packLabel")}</p>
-						<div className="flex flex-wrap gap-2">
-							{reference.packs.map((pack) => (
-								<Link
-									key={pack}
-									href={pack === "site" ? "/#pack-site" : themeHref(pack)}
-									className="inline-flex items-center gap-1.5 text-sm font-medium text-secondary hover:underline underline-offset-4"
-								>
-									{tPacks(`${pack}.name`)}
-									<ArrowRight className="size-3.5" />
-								</Link>
-							))}
-						</div>
-					</div>
-				)}
 				{video && (
 					<button
 						type="button"

@@ -120,6 +120,14 @@ export const REFERENCES: Reference[] = [
 	{ id: "afpa", name: "AFPA", logo: "/logos/afpa-seeklogo.svg", logoClassName: "h-8", packs: ["site"] },
 	{ id: "agc", name: "AGC", logo: "/logos/AGC_Logo.svg", packs: ["securite"] },
 	{ id: "exotec", name: "Exotec", logo: "/logos/exotec-logo.svg", logoClassName: "h-4", packs: ["securite"] },
+	{
+		id: "aluminium-dunkerque",
+		name: "Aluminium Dunkerque",
+		logo: "/logos/aluminium-dunkerque.png",
+		logoClassName: "h-10",
+		packs: ["communication"],
+	},
+	{ id: "ecosysteme-d", name: "Écosystème D", logo: "/logos/ecosysteme-d.png", logoClassName: "h-7", packs: ["communication"] },
 ];
 
 export function packReferences(pack: PackKey) {

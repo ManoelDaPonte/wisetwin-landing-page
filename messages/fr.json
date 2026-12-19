@@ -43,8 +43,7 @@
 		"contact": "Contact",
 		"quote": "Devis gratuit",
 		"allTools": "Toutes nos briques",
-		"themes": "Thèmes",
-		"references": "Références"
+		"themes": "Thèmes"
 	},
 	"hero": {
 		"badge": "Transfert de compétences industrielles",
@@ -204,7 +203,7 @@
 			}
 		},
 		"packages": {
-			"title": "Des formations packagées, par thème",
+			"title": "Des solutions d'accompagnement, par thème",
 			"subtitle": "Choisissez un pack, nous l'adaptons à vos installations. Accompagnement et formation de vos équipes inclus.",
 			"includesLabel": "Exemples de contenus",
 			"featured": "Le plus complet",
@@ -417,10 +416,6 @@
 		}
 	},
 	"references": {
-		"eyebrow": "Références",
-		"title": "Ils ont choisi un pack",
-		"subtitle": "Industriels et organismes de formation qui transmettent leurs savoir-faire avec WiseTwin.",
-		"packLabel": "Pack choisi",
 		"videoBadge": "Témoignage",
 		"watchCta": "Voir le témoignage"
 	},

@@ -5,7 +5,6 @@ import { load } from "outstatic/server";
 export const dynamic = "force-dynamic";
 import HomeClient from "@/components/pages/home-client";
 import { getReadingTime } from "@/lib/reading-time";
-import { getTestimonialVideos } from "@/lib/testimonial-videos";
 
 export async function generateMetadata({
 	params,
@@ -93,12 +92,9 @@ export default async function Home({
 		readingTime: getReadingTime((post.content as string) || ""),
 	}));
 
-	const testimonialVideos = await getTestimonialVideos();
-
 	return (
 		<HomeClient
 			latestPosts={latestPosts}
-			testimonialVideos={testimonialVideos}
 		/>
 	);
 }

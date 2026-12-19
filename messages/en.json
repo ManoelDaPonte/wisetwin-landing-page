@@ -43,8 +43,7 @@
 		"contact": "Contact",
 		"quote": "Free quote",
 		"allTools": "All our bricks",
-		"themes": "Topics",
-		"references": "References"
+		"themes": "Topics"
 	},
 	"hero": {
 		"badge": "Industrial skills transfer",
@@ -204,7 +203,7 @@
 			}
 		},
 		"packages": {
-			"title": "Packaged trainings, by topic",
+			"title": "Support solutions, by topic",
 			"subtitle": "Pick a pack, we adapt it to your facilities. Support and training of your teams included.",
 			"includesLabel": "Sample content",
 			"featured": "Most complete",
@@ -417,10 +416,6 @@
 		}
 	},
 	"references": {
-		"eyebrow": "References",
-		"title": "They chose a pack",
-		"subtitle": "Manufacturers and training organizations passing on their know-how with WiseTwin.",
-		"packLabel": "Chosen pack",
 		"videoBadge": "Testimonial",
 		"watchCta": "Watch the testimonial"
 	},

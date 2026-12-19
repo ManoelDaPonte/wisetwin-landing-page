@@ -238,7 +238,7 @@ export default function ThemeClient({ theme, videos }: { theme: ThemeKey; videos
 					<div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
 						{testimonials.map((reference, i) => (
 							<Reveal key={reference.id} delay={i * 0.08} className="h-full">
-								<ReferenceCard reference={reference} videos={videos} showPacks={false} />
+								<ReferenceCard reference={reference} videos={videos} />
 							</Reveal>
 						))}
 					</div>

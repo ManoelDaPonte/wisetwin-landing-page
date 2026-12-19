@@ -58,7 +58,6 @@ export function Header() {
 	// Après les deux menus déroulants (Thèmes, Produits), dans l'ordre de la home
 	const menuItemsAfter = [
 		{ title: t("method"), href: "/#methode" },
-		{ title: t("references"), href: "/#references" },
 		{ title: t("team"), href: "/#equipe" },
 		{ title: t("blog"), href: "/blog" },
 	];

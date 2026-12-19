@@ -7,7 +7,6 @@ export { ExpertisesSection } from "./home/expertises-section";
 export { MethodSection } from "./home/method-section";
 export { ToolsSection } from "./home/tools-section";
 export { TerritorySection } from "./home/territory-section";
-export { ReferencesSection } from "./home/references-section";
 export { TeamSection } from "./home/team-section";
 export { SecuritySection } from "./home/security-section";
 export { BlogSection } from "./home/blog-section";

@@ -12,7 +12,6 @@ export function Footer() {
 
 	const navLinks = [
 		{ label: t("nav.method"), href: "/#methode" },
-		{ label: t("nav.references"), href: "/#references" },
 		{ label: t("nav.team"), href: "/#equipe" },
 		{ label: t("nav.territory"), href: "/#territoire" },
 		{ label: t("nav.blog"), href: "/blog" },
