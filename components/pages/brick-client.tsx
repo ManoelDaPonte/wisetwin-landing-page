@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { motion, useReducedMotion } from "framer-motion";
 import { Section } from "@/components/common/section";
+import { ThemeChips } from "@/components/common/theme-chips";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/reveal";
 import { cn } from "@/lib/utils";
@@ -172,6 +173,9 @@ export default function BrickClient({ brick }: { brick: BrickKey }) {
 									{t("common.ctaPlatform")}
 								</Link>
 							</Button>
+						</motion.div>
+						<motion.div variants={item}>
+							<ThemeChips product={brick} className="mt-8" />
 						</motion.div>
 					</motion.div>
 

@@ -18,6 +18,7 @@ import {
 	Sparkles,
 	ArrowRight,
 } from "lucide-react";
+import { ThemeChips } from "@/components/common/theme-chips";
 import { Button } from "@/components/ui/button";
 import { Section } from "@/components/common/section";
 import { Reveal } from "@/components/ui/reveal";
@@ -406,6 +407,9 @@ export default function WiseTrainerClient() {
 								<Button size="lg" variant="outline" className="h-12 px-7" asChild>
 									<a href="#pricing">{t("hero.ctaSecondary")}</a>
 								</Button>
+							</motion.div>
+							<motion.div variants={item}>
+								<ThemeChips product="plateforme" className="mt-8" />
 							</motion.div>
 						</motion.div>
 

@@ -4,12 +4,13 @@ import {
 	HeroSequence,
 	TrustedBySection,
 	TeamSection,
-	// TestimonialsSection, — désactivé en attendant les vraies vidéos clients
+	ReferencesSection,
 	MethodSection,
 	ToolsSection,
 	TerritorySection,
 	ContactSection,
 } from "@/components/sections";
+import type { TestimonialVideos } from "@/lib/themes";
 
 type Post = {
 	title: string;
@@ -22,10 +23,10 @@ type Post = {
 
 // Home allégée (branche feat/home-premium) : la séquence du cube remplace le hero,
 // les convictions et les savoir-faire ; le blog n'est plus sur la home (menu + footer).
-export default function HomeClient(_props: {
+export default function HomeClient({ testimonialVideos }: {
 	latestPosts: Post[];
-	// Conservé pour la réactivation des témoignages (pool public/videos/temoignages/)
-	testimonialVideos: string[];
+	// Témoignages vidéo des références : public/videos/temoignages/<id>.mp4
+	testimonialVideos: TestimonialVideos;
 }) {
 	return (
 		<>
@@ -33,6 +34,7 @@ export default function HomeClient(_props: {
 			<TrustedBySection />
 			<ToolsSection />
 			<MethodSection />
+			<ReferencesSection videos={testimonialVideos} />
 			<TeamSection />
 			<TerritorySection />
 			<ContactSection />

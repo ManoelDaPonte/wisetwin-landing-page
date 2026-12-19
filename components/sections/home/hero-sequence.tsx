@@ -14,6 +14,8 @@ import {
 } from "framer-motion";
 import { ArrowRight, Gauge, ShieldCheck, UserPlus, Wrench } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Link } from "@/i18n/navigation";
+import { themeHref } from "@/lib/themes";
 import { cn } from "@/lib/utils";
 
 const HeroCubeScene = dynamic(() => import("./hero-cube-scene"), { ssr: false });
@@ -22,11 +24,12 @@ const EASE = [0.21, 0.47, 0.32, 0.98] as const;
 
 // Les 4 cartes (les publics du transfert de compétences) reprennent la position des
 // 4 fragments : arrière à gauche / à droite (en haut), avant à gauche / à droite (en bas)
+// Chaque carte mène à la page du thème correspondant.
 const domains = [
-	{ key: "operators", side: "left", icon: Gauge },
-	{ key: "newcomers", side: "left", icon: UserPlus },
-	{ key: "maintenance", side: "right", icon: Wrench },
-	{ key: "safety", side: "right", icon: ShieldCheck },
+	{ key: "operators", side: "left", icon: Gauge, theme: "production" },
+	{ key: "newcomers", side: "left", icon: UserPlus, theme: "securite" },
+	{ key: "maintenance", side: "right", icon: Wrench, theme: "maintenance" },
+	{ key: "safety", side: "right", icon: ShieldCheck, theme: "securite" },
 ] as const;
 
 type Phase = "intro" | "reveal" | "domains" | "between";
@@ -185,11 +188,15 @@ export function HeroSequence() {
 										.map((d) => {
 											const Icon = d.icon;
 											return (
-												<div
+												<Link
 													key={d.key}
+													href={themeHref(d.theme)}
+													tabIndex={phase === "domains" ? 0 : -1}
 													className={cn(
-														"relative w-full max-w-sm overflow-hidden rounded-2xl border border-secondary/30 bg-card/95 p-4 md:p-6 shadow-2xl shadow-black/40 backdrop-blur-md",
-														"before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-gradient-to-r before:from-transparent before:via-secondary before:to-transparent"
+														"relative block w-full max-w-sm overflow-hidden rounded-2xl border border-secondary/30 bg-card/95 p-4 md:p-6 shadow-2xl shadow-black/40 backdrop-blur-md",
+														"before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-gradient-to-r before:from-transparent before:via-secondary before:to-transparent",
+														"transition-colors hover:border-secondary/70",
+														phase === "domains" && "pointer-events-auto"
 													)}
 												>
 													<div
@@ -208,7 +215,7 @@ export function HeroSequence() {
 													<p className="hidden md:block mt-3 text-base text-foreground/75 leading-relaxed">
 														{t(`domains.items.${d.key}.hook`)}
 													</p>
-												</div>
+												</Link>
 											);
 										})}
 								</div>

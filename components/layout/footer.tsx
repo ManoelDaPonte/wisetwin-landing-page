@@ -4,17 +4,24 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Linkedin, Mail, MapPin } from "lucide-react";
 import { Logo } from "@/components/ui/logo";
+import { THEMES, themeHref } from "@/lib/themes";
 
 export function Footer() {
 	const t = useTranslations();
 	const currentYear = new Date().getFullYear();
 
 	const navLinks = [
-		{ label: t("nav.expertise"), href: "/#enjeux" },
-		{ label: t("nav.team"), href: "/#equipe" },
 		{ label: t("nav.method"), href: "/#methode" },
+		{ label: t("nav.references"), href: "/#references" },
+		{ label: t("nav.team"), href: "/#equipe" },
+		{ label: t("nav.territory"), href: "/#territoire" },
 		{ label: t("nav.blog"), href: "/blog" },
 	];
+
+	const themeLinks = THEMES.map((theme) => ({
+		label: t(`themes.${theme}.title`),
+		href: themeHref(theme),
+	}));
 
 	const toolLinks = [
 		{ label: t("tools.bricks.wisetrainer.title"), href: "/solutions/wisetrainer" },
@@ -33,7 +40,7 @@ export function Footer() {
 	return (
 		<footer className="bg-muted/50 border-t">
 			<div className="container mx-auto px-4 py-12">
-				<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+				<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
 					<div className="lg:col-span-1">
 						<Link href="/" className="inline-block mb-4">
 							<Logo variant="wisetwin" width={150} height={40} className="h-10 w-auto" />
@@ -59,6 +66,22 @@ export function Footer() {
 								<Mail className="size-5" />
 							</a>
 						</div>
+					</div>
+
+					<div>
+						<h4 className="font-medium text-sm mb-4">{t("footer.themes")}</h4>
+						<ul className="space-y-3">
+							{themeLinks.map((link) => (
+								<li key={link.href}>
+									<Link
+										href={link.href}
+										className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+									>
+										{link.label}
+									</Link>
+								</li>
+							))}
+						</ul>
 					</div>
 
 					<div>

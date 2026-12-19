@@ -51,17 +51,25 @@ mentors and managers are trained to run sessions and steer the platform, the fir
 sessions are run together; (5) follow-up: skills tracking, regular check-ins,
 procedure updates and new bricks as needs grow. Deliverables belong to the client.
 
-Packaged trainings by trade (support and team training always included, priced on
-quote according to the facilities, number of modules and sites):
-- Safety pack (employees, temp workers, subcontractors): immersive safety induction of
-  the site, real-life scenarios and hazard spotting, regulatory modules built from the
-  client's documents, quizzes, attestations and refreshers.
-- Maintenance pack (maintenance, methods, process): 3D simulator of the equipment,
-  intervention and lockout procedures, capture of senior technicians' know-how.
-- Production pack (operators and machine drivers): operation simulator, operating
-  procedures and quality checks, onboarding path for new hires.
+Packaged trainings by topic (support and team training always included, priced on
+quote according to the facilities, number of modules and sites). Each topic has its
+own page listing the challenges, the pack content, the tools involved and the client
+references:
+- Safety (https://wisetwin.eu/fr/themes/securite): immersive safety induction of the
+  site, real-life scenarios and hazard spotting, regulatory modules built from the
+  client's documents, quizzes, attestations and refreshers. Chosen by AGC and Exotec.
+- Maintenance (https://wisetwin.eu/fr/themes/maintenance): 3D simulator of the
+  equipment, intervention and lockout procedures, capture of senior technicians'
+  know-how.
+- Production & process (https://wisetwin.eu/fr/themes/production): operation
+  simulator, operating procedures and settings, onboarding path for new hires.
+- Quality (https://wisetwin.eu/fr/themes/qualite): procedures and job sheets turned
+  into trainings, simulation of inspections and typical defects, training
+  traceability for audits.
+- Communication (https://wisetwin.eu/fr/themes/communication): virtual tours,
+  interactive map of sites and projects, 3D and video for the employer brand.
 - Site program (the whole site, over time): several packs combined and rolled out in
-  stages, with the platform to track skills and regular follow-up.
+  stages, with the platform to track skills and regular follow-up. Chosen by AFPA.
 Bricks can be added or removed at any time; the price follows.
 
 ## Tools (born in the field)
@@ -122,8 +130,13 @@ Three units; the team assembles on the fly around each project:
 
 ## Key pages
 
-- [Home (FR)](https://wisetwin.eu/fr): positioning, challenges, tools, method, team,
-  contact
+- [Home (FR)](https://wisetwin.eu/fr): positioning, tools, support method, packs by
+  topic, references, team, contact
+- Topic pages (FR): [Safety](https://wisetwin.eu/fr/themes/securite),
+  [Maintenance](https://wisetwin.eu/fr/themes/maintenance),
+  [Production & process](https://wisetwin.eu/fr/themes/production),
+  [Quality](https://wisetwin.eu/fr/themes/qualite),
+  [Communication](https://wisetwin.eu/fr/themes/communication)
 - [WiseTrainer (FR)](https://wisetwin.eu/fr/solutions/wisetrainer): 3D training
   simulators, the five skills transfer challenges
 - [WiseTour (FR)](https://wisetwin.eu/fr/solutions/wisetour): immersive safety

@@ -35,14 +35,16 @@
 	},
 	"nav": {
 		"expertise": "Challenges",
-		"tools": "Our tools",
-		"method": "Method",
+		"tools": "Products",
+		"method": "Our support",
 		"territory": "Territory",
 		"team": "Team",
 		"blog": "News",
 		"contact": "Contact",
 		"quote": "Free quote",
-		"allTools": "All our bricks"
+		"allTools": "All our bricks",
+		"themes": "Topics",
+		"references": "References"
 	},
 	"hero": {
 		"badge": "Industrial skills transfer",
@@ -202,14 +204,14 @@
 			}
 		},
 		"packages": {
-			"title": "Packaged trainings, by trade",
+			"title": "Packaged trainings, by topic",
 			"subtitle": "Pick a pack, we adapt it to your facilities. Support and training of your teams included.",
 			"includesLabel": "Sample content",
 			"featured": "Most complete",
 			"cta": "Ask for this pack",
 			"pricing": "Each pack is priced according to your facilities, the number of modules and sites. Free quote, no commitment.",
-			"items": [
-				{
+			"items": {
+				"securite": {
 					"name": "Safety pack",
 					"audience": "Employees, temp workers, subcontractors",
 					"description": "Safety induction, safety culture and prevention, built on your site and your real risks.",
@@ -220,9 +222,9 @@
 						"Quizzes, attestations and refreshers"
 					]
 				},
-				{
+				"maintenance": {
 					"name": "Maintenance pack",
-					"audience": "Maintenance, methods, process",
+					"audience": "Maintenance and methods",
 					"description": "Understand the installation and rehearse interventions before touching it.",
 					"includes": [
 						"3D simulator of your equipment",
@@ -231,18 +233,40 @@
 						"Training of your mentors"
 					]
 				},
-				{
-					"name": "Production pack",
-					"audience": "Operators and machine drivers",
+				"production": {
+					"name": "Production & process pack",
+					"audience": "Operators, machine drivers, process",
 					"description": "Faster onboarding on the job, on a 3D replica of their own machine.",
 					"includes": [
 						"Operation simulator of your installation",
-						"Operating procedures and quality checks",
+						"Operating procedures and settings",
 						"Onboarding path for new hires",
 						"Training of your trainers"
 					]
 				},
-				{
+				"qualite": {
+					"name": "Quality pack",
+					"audience": "Quality, inspection, continuous improvement",
+					"description": "Your quality standards learned, understood and applied the same way by every team.",
+					"includes": [
+						"Procedures and job sheets turned into trainings",
+						"Simulation of inspections and typical defects",
+						"Trainings updated as soon as the procedure changes",
+						"Training traceability for your audits"
+					]
+				},
+				"communication": {
+					"name": "Communication pack",
+					"audience": "Management, HR, communication",
+					"description": "Your sites, trades and projects, visible to your candidates, clients and partners.",
+					"includes": [
+						"Virtual tour of your site",
+						"Interactive map of your sites and projects",
+						"3D and video content for your employer brand",
+						"Presentation of your projects to partners and residents"
+					]
+				},
+				"site": {
 					"name": "Site program",
 					"audience": "The whole site, over time",
 					"description": "Several packs combined and rolled out with you, with the platform to track everyone's skills.",
@@ -253,12 +277,152 @@
 						"Regular follow-up meetings"
 					]
 				}
-			],
+			},
 			"bricksTitle": "Bricks to add whenever you want",
 			"bricksText": "Ask AI, risk hunt, AI import of your documents, WiseTour editor, SSO, API, white label: turn a brick on when the need appears, off when it goes away. The price follows.",
 			"bricksCta": "Configure the platform",
 			"clientsLabel": "They chose it"
 		}
+	},
+	"themes": {
+		"common": {
+			"eyebrow": "Topic",
+			"menuTitle": "Topics",
+			"allPacks": "See all packs",
+			"challengesEyebrow": "Your challenges",
+			"challengesTitle": "What gets stuck in the field",
+			"packEyebrow": "The pack",
+			"productsEyebrow": "The tools",
+			"productsTitle": "The tools involved",
+			"productsSubtitle": "Every pack relies on our tools, adapted to your facilities.",
+			"referencesTitle": "They chose this pack",
+			"otherThemes": "Other topics",
+			"ctaTitle": "Let's talk about your site",
+			"ctaDescription": "A first discussion on site, free, to pinpoint what must be passed on first. Free quote, no commitment.",
+			"ctaQuote": "Ask for this pack",
+			"ctaPack": "See the pack",
+			"discover": "Discover",
+			"seeTheme": "See the topic",
+			"usedFor": "Used for"
+		},
+		"securite": {
+			"title": "Safety",
+			"tagline": "Induction, safety culture, prevention",
+			"metaTitle": "Industrial safety training and safety induction",
+			"metaDescription": "Immersive safety induction of your site, real-life scenarios and hazard spotting: WiseTwin builds the safety training of your employees, temp workers and subcontractors on your real facilities.",
+			"headline": "A safety culture people live, not just posters.",
+			"subtitle": "Safety inductions, real-life scenarios and prevention built on your site and your real risks, so everyone knows the right reflexes before they need them.",
+			"challenges": [
+				{
+					"title": "People arriving all the time",
+					"description": "Temp workers, subcontractors, new hires: the safety induction is repeated endlessly and ties up your HSE teams."
+				},
+				{
+					"title": "Instructions that don't stick",
+					"description": "A slideshow in a meeting room cannot replace discovering the risk zones. Instructions are forgotten at the door."
+				},
+				{
+					"title": "Traceability to prove",
+					"description": "Who was trained, when and on what: after an audit or an accident, you need to show it."
+				}
+			]
+		},
+		"maintenance": {
+			"title": "Maintenance",
+			"tagline": "Interventions, lockout, know-how",
+			"metaTitle": "Industrial maintenance training and intervention procedures",
+			"metaDescription": "3D simulators of your equipment to train your technicians on intervention and lockout procedures, and pass on your experts' know-how before they leave.",
+			"headline": "Your technicians' know-how, passed on before it leaves.",
+			"subtitle": "Your teams understand the installation and rehearse interventions, even the rarest ones, on a 3D replica of your equipment.",
+			"challenges": [
+				{
+					"title": "Experts who leave",
+					"description": "Retirements and mobility: the know-how of senior technicians is written down nowhere."
+				},
+				{
+					"title": "Rare interventions",
+					"description": "Some operations happen once a year. Practicing on the real equipment is impossible."
+				},
+				{
+					"title": "Costly mistakes",
+					"description": "A forgotten lockout or a wrong move, and it means a line stop or an accident."
+				}
+			]
+		},
+		"production": {
+			"title": "Production & process",
+			"tagline": "Onboarding, operation, operating procedures",
+			"metaTitle": "Training for operators and machine drivers",
+			"metaDescription": "Operation simulators of your installations and interactive operating procedures to make your operators autonomous faster, without stopping production.",
+			"headline": "Operators autonomous faster, without stopping the line.",
+			"subtitle": "Onboarding, installation operation, settings and operating procedures: your operators practice on a 3D replica of their machine before going into production.",
+			"challenges": [
+				{
+					"title": "Slow skills ramp-up",
+					"description": "Training a machine driver takes weeks, side by side, on a machine that must keep producing."
+				},
+				{
+					"title": "Practices that vary",
+					"description": "Every shift has its habits. Operating procedures are not applied the same way everywhere."
+				},
+				{
+					"title": "Lines that cannot stop",
+					"description": "Training on the real equipment ties it up, with a risk for production and equipment."
+				}
+			]
+		},
+		"qualite": {
+			"title": "Quality",
+			"tagline": "Standards, inspections, compliance",
+			"metaTitle": "Quality training: standards, inspections and operating procedures",
+			"metaDescription": "Your quality documents turned into interactive trainings, simulation of inspections and typical defects, and training traceability for your audits.",
+			"headline": "The right inspections, applied by everyone, at every workstation.",
+			"subtitle": "Your standards and operating procedures become short interactive trainings, updated as soon as the procedure changes, and tracked for your audits.",
+			"challenges": [
+				{
+					"title": "Documents nobody reads",
+					"description": "Procedures, job sheets, instructions: the documentation exists but stays in binders."
+				},
+				{
+					"title": "Recurring defects",
+					"description": "The same non-conformities come back, because people never learned to recognize them."
+				},
+				{
+					"title": "Audits to prepare",
+					"description": "Proving that every operator is trained on the right version of the procedure takes forever."
+				}
+			]
+		},
+		"communication": {
+			"title": "Communication",
+			"tagline": "Virtual tours, employer brand, territory",
+			"metaTitle": "Virtual tours of industrial sites and communication",
+			"metaDescription": "Virtual tours of your sites, an interactive map of your locations and projects, 3D and video: show your facilities to future employees, clients and partners.",
+			"headline": "Show your sites as if people were there.",
+			"subtitle": "Virtual tours, interactive map and 3D to let people discover your facilities, trades and projects when they cannot come on site.",
+			"challenges": [
+				{
+					"title": "Little-known trades",
+					"description": "Candidates don't know what your plant looks like, nor what people really do there."
+				},
+				{
+					"title": "Hard-to-access sites",
+					"description": "Risk zones, confidentiality, distance: touring an industrial site is complicated."
+				},
+				{
+					"title": "Projects to explain",
+					"description": "Extension, decarbonization, new line: a technical plan speaks neither to your partners nor to local residents."
+				}
+			]
+		}
+	},
+	"references": {
+		"eyebrow": "References",
+		"title": "They chose a pack",
+		"subtitle": "Manufacturers and training organizations passing on their know-how with WiseTwin.",
+		"packLabel": "Chosen pack",
+		"videoBadge": "Testimonial",
+		"watchCta": "Watch the testimonial"
 	},
 	"tools": {
 		"eyebrow": "Our products",
@@ -326,40 +490,6 @@
 		],
 		"ambitionLabel": "Our ambition:",
 		"ambition": "make sure every industrial skill gets passed on, on every site, to every team, whatever the budget."
-	},
-	"testimonials": {
-		"eyebrow": "They trust us",
-		"title": "What they say about us",
-		"subtitle": "Real projects, from the Dunkirk basin and beyond.",
-		"videoBadge": "Testimonial",
-		"watchCta": "Play the video",
-		"items": [
-			{
-				"quote": "Our safety induction was digitized in a few weeks. Temporary workers are operational from day one, and every induction is finally tracked.",
-				"author": "HSE Manager",
-				"context": "Industrial site, Dunkirk basin"
-			},
-			{
-				"quote": "They understood our need in the field, proposed something simple and delivered fast. We started small, and we still work together today.",
-				"author": "Site Director",
-				"context": "Manufacturing industry, Hauts-de-France"
-			},
-			{
-				"quote": "The 3D simulator of our line changed our trainings: operators practice in real conditions, without stopping production.",
-				"author": "Training Manager",
-				"context": "Production site, France"
-			},
-			{
-				"quote": "A business application delivered in a few weeks, that finally fits our process. You can tell the team knows industry.",
-				"author": "Methods Manager",
-				"context": "Industrial site, Hauts-de-France"
-			},
-			{
-				"quote": "The interactive map changed our steering committees: everyone sees the same territory, up to date, in one link.",
-				"author": "Project Officer",
-				"context": "Territorial actor, Dunkirk coast"
-			}
-		]
 	},
 	"team": {
 		"eyebrow": "Who we are",
@@ -1139,7 +1269,8 @@
 		"legal": "Legal notice",
 		"privacy": "Privacy policy",
 		"terms": "Terms of sale",
-		"rights": "All rights reserved"
+		"rights": "All rights reserved",
+		"themes": "Topics"
 	},
 	"blog": {
 		"title": "News",

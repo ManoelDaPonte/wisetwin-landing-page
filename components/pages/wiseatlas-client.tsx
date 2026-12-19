@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { motion, useReducedMotion } from "framer-motion";
+import { ThemeChips } from "@/components/common/theme-chips";
 import { Button } from "@/components/ui/button";
 import { Section } from "@/components/common/section";
 import { Reveal } from "@/components/ui/reveal";
@@ -126,6 +127,9 @@ export default function WiseAtlasClient() {
 										{t("hero.cta")}
 									</Link>
 								</Button>
+							</motion.div>
+							<motion.div variants={item}>
+								<ThemeChips product="wiseatlas" className="mt-8" />
 							</motion.div>
 						</motion.div>
 

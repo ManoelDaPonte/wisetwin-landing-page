@@ -17,7 +17,7 @@ export function TeamSection() {
 	return (
 		<Section
 			id="equipe"
-			variant="muted"
+			variant="default"
 			header={{ title: t("title"), description: t("subtitle") }}
 		>
 			<div className="grid md:grid-cols-3 gap-5 lg:gap-6">

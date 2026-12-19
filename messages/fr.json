@@ -35,14 +35,16 @@
 	},
 	"nav": {
 		"expertise": "Enjeux",
-		"tools": "Nos outils",
-		"method": "Méthode",
+		"tools": "Produits",
+		"method": "Accompagnement",
 		"territory": "Territoire",
 		"team": "Équipe",
 		"blog": "Actualités",
 		"contact": "Contact",
 		"quote": "Devis gratuit",
-		"allTools": "Toutes nos briques"
+		"allTools": "Toutes nos briques",
+		"themes": "Thèmes",
+		"references": "Références"
 	},
 	"hero": {
 		"badge": "Transfert de compétences industrielles",
@@ -202,14 +204,14 @@
 			}
 		},
 		"packages": {
-			"title": "Des formations packagées, par métier",
+			"title": "Des formations packagées, par thème",
 			"subtitle": "Choisissez un pack, nous l'adaptons à vos installations. Accompagnement et formation de vos équipes inclus.",
 			"includesLabel": "Exemples de contenus",
 			"featured": "Le plus complet",
 			"cta": "Demander ce pack",
 			"pricing": "Chaque pack est chiffré selon vos installations, le nombre de modules et de sites. Devis gratuit, sans engagement.",
-			"items": [
-				{
+			"items": {
+				"securite": {
 					"name": "Pack Sécurité",
 					"audience": "Salariés, intérimaires, sous-traitants",
 					"description": "Accueil sécurité, culture sécurité et prévention, construits sur votre site et vos risques réels.",
@@ -220,9 +222,9 @@
 						"Quiz, attestations et recyclages"
 					]
 				},
-				{
+				"maintenance": {
 					"name": "Pack Maintenance",
-					"audience": "Maintenance, méthodes, process",
+					"audience": "Maintenance et méthodes",
 					"description": "Comprendre l'installation et répéter les interventions avant d'y toucher.",
 					"includes": [
 						"Simulateur 3D de vos équipements",
@@ -231,18 +233,40 @@
 						"Formation de vos tuteurs"
 					]
 				},
-				{
-					"name": "Pack Production",
-					"audience": "Opérateurs et conducteurs",
+				"production": {
+					"name": "Pack Production & process",
+					"audience": "Opérateurs, conducteurs, process",
 					"description": "Une prise de poste plus rapide, sur la réplique 3D de leur propre machine.",
 					"includes": [
 						"Simulateur de conduite de votre installation",
-						"Modes opératoires et contrôles qualité",
+						"Modes opératoires et réglages",
 						"Parcours d'intégration des nouveaux arrivants",
 						"Formation de vos formateurs"
 					]
 				},
-				{
+				"qualite": {
+					"name": "Pack Qualité",
+					"audience": "Qualité, contrôle, amélioration continue",
+					"description": "Vos standards qualité appris, compris et appliqués de la même façon par toutes les équipes.",
+					"includes": [
+						"Procédures et fiches de poste transformées en formations",
+						"Simulation des contrôles et des défauts types",
+						"Formations à jour dès que la procédure change",
+						"Traçabilité des formations pour vos audits"
+					]
+				},
+				"communication": {
+					"name": "Pack Communication",
+					"audience": "Direction, RH, communication",
+					"description": "Vos sites, vos métiers et vos projets, visibles par vos candidats, clients et partenaires.",
+					"includes": [
+						"Visite virtuelle de votre site",
+						"Carte interactive de vos sites et projets",
+						"Contenus 3D et vidéo pour votre marque employeur",
+						"Présentation de vos projets aux partenaires et riverains"
+					]
+				},
+				"site": {
 					"name": "Programme site",
 					"audience": "Tout le site, sur la durée",
 					"description": "Plusieurs packs combinés et déployés avec vous, avec la plateforme pour suivre les compétences de chacun.",
@@ -253,12 +277,152 @@
 						"Points de suivi réguliers"
 					]
 				}
-			],
+			},
 			"bricksTitle": "Des briques à ajouter quand vous voulez",
 			"bricksText": "Ask AI, chasse aux risques, import IA de vos documents, éditeur WiseTour, SSO, API, marque blanche : activez une brique quand le besoin apparaît, retirez-la quand il disparaît. Le prix suit.",
 			"bricksCta": "Configurer la plateforme",
 			"clientsLabel": "Ils l'ont choisi"
 		}
+	},
+	"themes": {
+		"common": {
+			"eyebrow": "Thème",
+			"menuTitle": "Thèmes",
+			"allPacks": "Voir tous les packs",
+			"challengesEyebrow": "Vos enjeux",
+			"challengesTitle": "Ce qui coince sur le terrain",
+			"packEyebrow": "Le pack",
+			"productsEyebrow": "Les outils",
+			"productsTitle": "Les outils mobilisés",
+			"productsSubtitle": "Chaque pack s'appuie sur nos outils, adaptés à vos installations.",
+			"referencesTitle": "Ils ont choisi ce pack",
+			"otherThemes": "Les autres thèmes",
+			"ctaTitle": "Parlons de votre site",
+			"ctaDescription": "Un premier échange sur le terrain, offert, pour identifier ce qui doit être transmis en priorité. Devis gratuit, sans engagement.",
+			"ctaQuote": "Demander ce pack",
+			"ctaPack": "Voir le pack",
+			"discover": "Découvrir",
+			"seeTheme": "Voir le thème",
+			"usedFor": "Utilisé pour"
+		},
+		"securite": {
+			"title": "Sécurité",
+			"tagline": "Accueil, culture sécurité, prévention",
+			"metaTitle": "Formation sécurité industrielle et accueil sécurité",
+			"metaDescription": "Accueil sécurité immersif de votre site, mises en situation et repérage des risques : WiseTwin construit la formation sécurité de vos salariés, intérimaires et sous-traitants sur vos installations réelles.",
+			"headline": "Une culture sécurité vécue, pas affichée.",
+			"subtitle": "Accueils sécurité, mises en situation et prévention construits sur votre site et vos risques réels, pour que chacun connaisse les bons réflexes avant d'en avoir besoin.",
+			"challenges": [
+				{
+					"title": "Des arrivées en continu",
+					"description": "Intérimaires, sous-traitants, nouveaux embauchés : l'accueil sécurité se répète sans cesse et mobilise vos équipes HSE."
+				},
+				{
+					"title": "Des consignes qui ne marquent pas",
+					"description": "Un diaporama en salle ne remplace pas la découverte des zones à risque. Les consignes s'oublient dès la sortie."
+				},
+				{
+					"title": "Une traçabilité à prouver",
+					"description": "Qui a été formé, quand et sur quoi : en cas d'audit ou d'accident, il faut pouvoir le montrer."
+				}
+			]
+		},
+		"maintenance": {
+			"title": "Maintenance",
+			"tagline": "Interventions, consignation, savoir-faire",
+			"metaTitle": "Formation maintenance industrielle et procédures d'intervention",
+			"metaDescription": "Simulateurs 3D de vos équipements pour former vos techniciens aux procédures d'intervention et de consignation, et transmettre le savoir-faire de vos experts avant leur départ.",
+			"headline": "Le savoir-faire de vos techniciens, transmis avant qu'il ne parte.",
+			"subtitle": "Vos équipes comprennent l'installation et répètent les interventions, même les plus rares, sur la réplique 3D de vos équipements.",
+			"challenges": [
+				{
+					"title": "Des experts qui partent",
+					"description": "Départs en retraite et mobilité : le savoir-faire des techniciens expérimentés n'est écrit nulle part."
+				},
+				{
+					"title": "Des interventions rares",
+					"description": "Certaines opérations n'arrivent qu'une fois par an. Impossible de s'entraîner sur l'équipement réel."
+				},
+				{
+					"title": "Des erreurs qui coûtent cher",
+					"description": "Une consignation oubliée ou une mauvaise manipulation, et c'est l'arrêt de ligne ou l'accident."
+				}
+			]
+		},
+		"production": {
+			"title": "Production & process",
+			"tagline": "Prise de poste, conduite, modes opératoires",
+			"metaTitle": "Formation des opérateurs et conducteurs de machines",
+			"metaDescription": "Simulateurs de conduite de vos installations et modes opératoires interactifs pour rendre vos opérateurs autonomes plus vite, sans arrêter la production.",
+			"headline": "Des opérateurs autonomes plus vite, sans arrêter la ligne.",
+			"subtitle": "Prise de poste, conduite d'installation, réglages et modes opératoires : vos opérateurs s'entraînent sur la réplique 3D de leur machine avant de passer en production.",
+			"challenges": [
+				{
+					"title": "Une montée en compétence lente",
+					"description": "Former un conducteur prend des semaines, en binôme, sur une machine qui doit continuer à produire."
+				},
+				{
+					"title": "Des pratiques qui varient",
+					"description": "Chaque équipe a ses habitudes. Les modes opératoires ne sont pas appliqués de la même façon partout."
+				},
+				{
+					"title": "Des lignes qu'on ne peut pas arrêter",
+					"description": "Former sur l'équipement réel, c'est le mobiliser, avec un risque pour la production et le matériel."
+				}
+			]
+		},
+		"qualite": {
+			"title": "Qualité",
+			"tagline": "Standards, contrôles, conformité",
+			"metaTitle": "Formation qualité : standards, contrôles et modes opératoires",
+			"metaDescription": "Vos documents qualité transformés en formations interactives, la simulation des contrôles et des défauts types, et la traçabilité des formations pour vos audits.",
+			"headline": "Les bons contrôles, appliqués par tous, à chaque poste.",
+			"subtitle": "Vos standards et vos modes opératoires deviennent des formations courtes et interactives, à jour dès que la procédure change, et tracées pour vos audits.",
+			"challenges": [
+				{
+					"title": "Des documents que personne ne lit",
+					"description": "Procédures, fiches de poste, instructions : la documentation existe, mais reste dans les classeurs."
+				},
+				{
+					"title": "Des défauts qui se répètent",
+					"description": "Les mêmes non-conformités reviennent, faute d'avoir appris à les reconnaître."
+				},
+				{
+					"title": "Des audits à préparer",
+					"description": "Prouver que chaque opérateur est formé à la bonne version de la procédure prend un temps fou."
+				}
+			]
+		},
+		"communication": {
+			"title": "Communication",
+			"tagline": "Visites virtuelles, marque employeur, territoire",
+			"metaTitle": "Visites virtuelles de site industriel et communication",
+			"metaDescription": "Visites virtuelles de vos sites, carte interactive de vos implantations et de vos projets, 3D et vidéo : montrez vos installations à vos futurs collaborateurs, clients et partenaires.",
+			"headline": "Montrez vos sites comme si on y était.",
+			"subtitle": "Visites virtuelles, carte interactive et 3D pour faire découvrir vos installations, vos métiers et vos projets à ceux qui ne peuvent pas venir sur place.",
+			"challenges": [
+				{
+					"title": "Des métiers méconnus",
+					"description": "Les candidats ne savent pas à quoi ressemble votre usine, ni ce qu'on y fait vraiment."
+				},
+				{
+					"title": "Des sites difficiles d'accès",
+					"description": "Zones à risque, confidentialité, distance : faire visiter un site industriel est compliqué."
+				},
+				{
+					"title": "Des projets à expliquer",
+					"description": "Extension, décarbonation, nouvelle ligne : un plan technique ne parle ni à vos partenaires ni aux riverains."
+				}
+			]
+		}
+	},
+	"references": {
+		"eyebrow": "Références",
+		"title": "Ils ont choisi un pack",
+		"subtitle": "Industriels et organismes de formation qui transmettent leurs savoir-faire avec WiseTwin.",
+		"packLabel": "Pack choisi",
+		"videoBadge": "Témoignage",
+		"watchCta": "Voir le témoignage"
 	},
 	"tools": {
 		"eyebrow": "Nos produits",
@@ -326,40 +490,6 @@
 		],
 		"ambitionLabel": "Notre ambition :",
 		"ambition": "que chaque savoir-faire industriel se transmette, sur chaque site, à chaque équipe, quel que soit le budget."
-	},
-	"testimonials": {
-		"eyebrow": "Ils nous font confiance",
-		"title": "Ce qu'ils disent de nous",
-		"subtitle": "Des projets concrets, du bassin dunkerquois et d'ailleurs.",
-		"videoBadge": "Témoignage",
-		"watchCta": "Lancer la vidéo",
-		"items": [
-			{
-				"quote": "Notre accueil sécurité a été digitalisé en quelques semaines. Les intérimaires sont opérationnels dès le premier jour, et chaque passage est enfin tracé.",
-				"author": "Responsable HSE",
-				"context": "Site industriel, bassin dunkerquois"
-			},
-			{
-				"quote": "Ils ont compris notre besoin sur le terrain, proposé simple et livré vite. On a commencé petit, on travaille toujours ensemble aujourd'hui.",
-				"author": "Directeur de site",
-				"context": "Industrie manufacturière, Hauts-de-France"
-			},
-			{
-				"quote": "Le simulateur 3D de notre ligne a changé nos formations : les opérateurs s'entraînent en conditions réelles, sans arrêter la production.",
-				"author": "Responsable formation",
-				"context": "Site de production, France"
-			},
-			{
-				"quote": "Une application métier livrée en quelques semaines, qui colle enfin à notre process. On sent que l'équipe connaît l'industrie.",
-				"author": "Responsable méthodes",
-				"context": "Site industriel, Hauts-de-France"
-			},
-			{
-				"quote": "La carte interactive a changé nos comités de pilotage : tout le monde voit le même territoire, à jour, en un lien.",
-				"author": "Chargé de mission",
-				"context": "Acteur territorial, littoral dunkerquois"
-			}
-		]
 	},
 	"team": {
 		"eyebrow": "Qui nous sommes",
@@ -1139,7 +1269,8 @@
 		"legal": "Mentions légales",
 		"privacy": "Politique de confidentialité",
 		"terms": "CGV",
-		"rights": "Tous droits réservés"
+		"rights": "Tous droits réservés",
+		"themes": "Thèmes"
 	},
 	"blog": {
 		"title": "Actualités",

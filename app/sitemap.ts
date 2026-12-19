@@ -1,5 +1,6 @@
 import { MetadataRoute } from "next";
 import { getDocuments } from "outstatic/server";
+import { THEMES, themeHref } from "@/lib/themes";
 
 export const dynamic = "force-dynamic";
 
@@ -14,6 +15,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		{ path: "/solutions/wisepaper", priority: 0.8 },
 		{ path: "/solutions/wisetour", priority: 0.8 },
 		{ path: "/solutions/wiseatlas", priority: 0.8 },
+		// Pages thème : une par thème de l'industrie, reliées aux packs et aux produits
+		...THEMES.map((theme) => ({ path: themeHref(theme), priority: 0.9 })),
 		{ path: "/legal", priority: 0.3 },
 		{ path: "/privacy", priority: 0.3 },
 		{ path: "/terms", priority: 0.3 },

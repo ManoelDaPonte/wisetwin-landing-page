@@ -36,6 +36,7 @@ import {
 	CollapsibleContent,
 	CollapsibleTrigger,
 } from "@/components/ui/collapsible";
+import { THEMES, themeHref, themeIcons } from "@/lib/themes";
 
 
 export function Header() {
@@ -44,15 +45,21 @@ export function Header() {
 	const [scrolled, setScrolled] = useState(false);
 	const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 	const [toolsOpen, setToolsOpen] = useState(false);
+	const [themesOpen, setThemesOpen] = useState(false);
 
-	// L'ordre suit celui des sections de la page d'accueil
-	const menuItemsBefore = [
-		{ title: t("expertise"), href: "/#enjeux" },
-		{ title: t("team"), href: "/#equipe" },
-		{ title: t("method"), href: "/#methode" },
-	];
+	// Thèmes de l'industrie : chacun a sa page (/themes/<thème>) et son pack sur la home
+	const themeItems = THEMES.map((theme) => ({
+		title: tGlobal(`themes.${theme}.title`),
+		tag: tGlobal(`themes.${theme}.tagline`),
+		href: themeHref(theme),
+		icon: themeIcons[theme],
+	}));
+
+	// Après les deux menus déroulants (Thèmes, Produits), dans l'ordre de la home
 	const menuItemsAfter = [
-		{ title: t("territory"), href: "/#territoire" },
+		{ title: t("method"), href: "/#methode" },
+		{ title: t("references"), href: "/#references" },
+		{ title: t("team"), href: "/#equipe" },
 		{ title: t("blog"), href: "/blog" },
 	];
 
@@ -123,19 +130,42 @@ export function Header() {
 					<div className="hidden lg:block">
 						<NavigationMenu>
 							<NavigationMenuList>
-								{menuItemsBefore.map((item) => (
-									<NavigationMenuItem key={item.title}>
-										<Link
-											href={item.href}
-											className={cn(
-												navigationMenuTriggerStyle(),
-												"bg-transparent hover:bg-accent/50"
-											)}
-										>
-											{item.title}
-										</Link>
-									</NavigationMenuItem>
-								))}
+								{/* Themes Dropdown */}
+								<NavigationMenuItem>
+									<NavigationMenuTrigger className="bg-transparent hover:bg-accent/50">
+										{t("themes")}
+									</NavigationMenuTrigger>
+									<NavigationMenuContent>
+										<div className="p-4 w-[460px]">
+											<div className="grid gap-1">
+												{themeItems.map((item) => {
+													const Icon = item.icon;
+													return (
+														<Link
+															key={item.href}
+															href={item.href}
+															className="flex items-center gap-3 rounded-xl p-3 transition-all border border-transparent hover:border-secondary/30 hover:bg-secondary/5"
+														>
+															<div className="size-10 bg-secondary/10 rounded-lg flex items-center justify-center shrink-0">
+																<Icon className="size-5 text-secondary" />
+															</div>
+															<div className="flex-1 min-w-0">
+																<p className="font-semibold text-sm">{item.title}</p>
+																<p className="text-xs text-muted-foreground truncate">{item.tag}</p>
+															</div>
+														</Link>
+													);
+												})}
+											</div>
+											<Link
+												href="/#packs"
+												className="mt-1.5 flex items-center justify-center rounded-xl px-4 py-2.5 border border-transparent hover:border-secondary/30 hover:bg-secondary/5 transition-all text-sm font-medium text-secondary"
+											>
+												{tGlobal("themes.common.allPacks")}
+											</Link>
+										</div>
+									</NavigationMenuContent>
+								</NavigationMenuItem>
 
 								{/* Tools Dropdown */}
 								<NavigationMenuItem>
@@ -229,17 +259,37 @@ export function Header() {
 
 									{/* Mobile Navigation */}
 									<nav className="flex-1 overflow-y-auto p-4">
-										{menuItemsBefore.map((item) => (
-											<SheetClose asChild key={item.title}>
-												<Link
-													href={item.href}
-													className="flex items-center p-3 rounded-lg hover:bg-accent transition-colors font-medium"
-													onClick={() => setMobileMenuOpen(false)}
-												>
-													{item.title}
-												</Link>
-											</SheetClose>
-										))}
+										{/* Themes Collapsible */}
+										<Collapsible open={themesOpen} onOpenChange={setThemesOpen} className="mb-2">
+											<CollapsibleTrigger className="flex items-center justify-between w-full p-3 rounded-lg hover:bg-accent transition-colors">
+												<span className="font-medium">{t("themes")}</span>
+												<ChevronDown
+													className={cn("size-4 transition-transform", themesOpen && "rotate-180")}
+												/>
+											</CollapsibleTrigger>
+											<CollapsibleContent className="pl-4 mt-1 space-y-1">
+												{themeItems.map((item) => {
+													const Icon = item.icon;
+													return (
+														<SheetClose asChild key={item.href}>
+															<Link
+																href={item.href}
+																className="flex items-center gap-3 p-3 rounded-lg hover:bg-accent transition-colors"
+																onClick={() => setMobileMenuOpen(false)}
+															>
+																<div className="size-8 bg-secondary/10 rounded-lg flex items-center justify-center shrink-0">
+																	<Icon className="size-4 text-secondary" />
+																</div>
+																<div>
+																	<div className="font-medium text-sm">{item.title}</div>
+																	<p className="text-xs text-muted-foreground">{item.tag}</p>
+																</div>
+															</Link>
+														</SheetClose>
+													);
+												})}
+											</CollapsibleContent>
+										</Collapsible>
 
 										{/* Tools Collapsible */}
 										<Collapsible

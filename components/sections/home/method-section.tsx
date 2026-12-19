@@ -1,12 +1,13 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { Section } from "@/components/common/section";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/reveal";
+import { ClientLogos, PackImage } from "@/components/common/pack-media";
 import { cn } from "@/lib/utils";
+import { PACKS, packReferences, themeHref } from "@/lib/themes";
 import { ArrowRight, Check, PenLine, Puzzle } from "lucide-react";
 
 const steps = ["diagnosis", "framing", "build", "deploy", "followup"] as const;
@@ -17,37 +18,15 @@ const offsets = ["lg:mt-2", "lg:mt-10", "lg:mt-4", "lg:mt-14", "lg:mt-6"] as con
 // La signature du devis se place entre le cadrage et la conception
 const SIGNATURE_BEFORE = 2;
 
-// Packs de formation par métier : volontairement sans prix (chiffrés au devis, ils évolueront).
-// Le dernier (programme site) est mis en avant.
+// Packs de formation par thème : volontairement sans prix (chiffrés au devis, ils évolueront).
+// L'ordre, les visuels et les références viennent de lib/themes.ts ; le programme site,
+// qui combine les packs, est mis en avant en dernier.
 type Package = {
 	name: string;
 	audience: string;
 	description: string;
 	includes: string[];
 };
-const FEATURED_PACKAGE = 3;
-
-// Visuel de chaque pack (même ordre que method.packages.items) : Sécurité, Maintenance,
-// Production, Programme site. Production est une illustration provisoire, à remplacer par
-// une capture de simulateur.
-const packImages = [
-	"/image/packs/securite.webp",
-	"/image/packs/maintenance.webp",
-	"/image/packs/production.webp",
-	"/image/packs/programme-site.webp",
-] as const;
-
-// Références clients par pack (même ordre). Les packs sans référence n'affichent rien.
-type Client = { name: string; logo: string; className?: string };
-const packClients: Client[][] = [
-	[
-		{ name: "AGC", logo: "/logos/AGC_Logo.svg" },
-		{ name: "Exotec", logo: "/logos/exotec-logo.svg", className: "h-4" },
-	],
-	[],
-	[],
-	[{ name: "AFPA", logo: "/logos/afpa-seeklogo.svg", className: "h-7" }],
-];
 
 function SignatureLabel({ label }: { label: string }) {
 	return (
@@ -60,7 +39,8 @@ function SignatureLabel({ label }: { label: string }) {
 
 export function MethodSection() {
 	const t = useTranslations("method");
-	const packages = t.raw("packages.items") as Package[];
+	const tThemes = useTranslations("themes.common");
+	const packages = t.raw("packages.items") as Record<string, Package>;
 
 	return (
 		<Section
@@ -152,34 +132,34 @@ export function MethodSection() {
 				</div>
 			</Reveal>
 
-			{/* Packs de formation par métier, briques ajoutables ensuite */}
-			<div className="mt-20 md:mt-24">
+			{/* Packs de formation par thème, briques ajoutables ensuite */}
+			<div id="packs" className="mt-20 md:mt-24 scroll-mt-28">
 				<Reveal>
 					<div className="mb-10 text-center">
 						<h3 className="text-2xl md:text-3xl font-bold tracking-tight">{t("packages.title")}</h3>
 						<p className="mt-3 text-muted-foreground">{t("packages.subtitle")}</p>
 					</div>
 				</Reveal>
-				<div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
-					{packages.map((pack, i) => {
-						const featured = i === FEATURED_PACKAGE;
+				<div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+					{PACKS.map((key, i) => {
+						const pack = packages[key];
+						const featured = key === "site";
+						const clients = packReferences(key);
 						return (
-							<Reveal key={pack.name} delay={i * 0.1} className="h-full">
+							<Reveal key={key} delay={(i % 3) * 0.1} className="h-full">
 								<div
+									id={`pack-${key}`}
 									className={cn(
-										"relative h-full rounded-2xl border bg-card flex flex-col",
+										"relative h-full scroll-mt-28 rounded-2xl border bg-card flex flex-col",
 										featured ? "border-secondary/50" : "border-border"
 									)}
 								>
-									<div className="relative aspect-[16/10] overflow-hidden rounded-t-2xl bg-muted">
-										<Image
-											src={packImages[i]}
-											alt={pack.name}
-											fill
-											className="object-cover"
-											sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
-										/>
-									</div>
+									<PackImage
+										pack={key}
+										alt={pack.name}
+										className="aspect-[16/10] rounded-t-2xl"
+										sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+									/>
 									{featured && (
 										<span className="absolute -top-3 left-7 z-10 text-[11px] font-semibold uppercase tracking-wider bg-secondary text-secondary-foreground px-3 py-1 rounded-full">
 											{t("packages.featured")}
@@ -201,35 +181,30 @@ export function MethodSection() {
 											))}
 										</ul>
 										<div className="mt-auto pt-5 border-t border-border">
-											{packClients[i]?.length > 0 && (
+											{clients.length > 0 && (
 												<div className="mb-5">
 													<p className="mb-3 text-xs uppercase tracking-[0.15em] text-muted-foreground">
 														{t("packages.clientsLabel")}
 													</p>
-													<div className="flex items-center gap-6">
-														{packClients[i].map((client) => (
-															<Image
-																key={client.name}
-																src={client.logo}
-																alt={client.name}
-																width={120}
-																height={40}
-																className={cn(
-																	"h-6 w-auto object-contain opacity-80 dark:brightness-0 dark:invert",
-																	client.className
-																)}
-															/>
-														))}
-													</div>
+													<ClientLogos clients={clients} />
 												</div>
 											)}
-											<Button variant={featured ? "default" : "outline"} className="w-full" asChild>
-												<a href="#contact">
-													{t("packages.cta")}
-													<ArrowRight className="size-4 ml-2" />
-												</a>
-											</Button>
-									</div>
+											<div className="flex flex-col sm:flex-row gap-2">
+												{key !== "site" && (
+													<Button variant="ghost" className="flex-1" asChild>
+														<Link href={themeHref(key)}>
+															{tThemes("seeTheme")}
+														</Link>
+													</Button>
+												)}
+												<Button variant={featured ? "default" : "outline"} className="flex-1" asChild>
+													<a href="#contact">
+														{t("packages.cta")}
+														<ArrowRight className="size-4 ml-2" />
+													</a>
+												</Button>
+											</div>
+										</div>
 									</div>
 								</div>
 							</Reveal>
