@@ -137,7 +137,7 @@ export function HeroSection() {
 								className="h-13 px-8 text-base font-medium"
 								asChild
 							>
-								<a href="#expertises">{t("ctaSecondary")}</a>
+								<a href="#enjeux">{t("ctaSecondary")}</a>
 							</Button>
 						</motion.div>
 

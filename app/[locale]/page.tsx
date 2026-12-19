@@ -34,28 +34,28 @@ export async function generateMetadata({
 	const keywords =
 		locale === "fr"
 			? [
-					"conseil transformation digitale industrie",
-					"développement logiciel industriel sur mesure",
-					"digitalisation formation industrielle",
-					"formation immersive",
-					"simulateur 3D",
+					"transfert de compétences industrielles",
+					"formation des opérateurs",
+					"formation maintenance industrielle",
+					"accueil sécurité immersif",
+					"intégration nouveaux arrivants industrie",
+					"culture sécurité",
+					"simulateur 3D de formation",
 					"jumeau numérique",
 					"prévention HSE",
-					"excellence opérationnelle",
-					"application métier sur mesure",
-					"intelligence artificielle industrie",
+					"formation sans arrêt de production",
 				]
 			: [
-					"industrial digital transformation consulting",
-					"custom industrial software development",
-					"industrial training digitization",
-					"immersive training",
-					"3D simulator",
+					"industrial skills transfer",
+					"operator training",
+					"industrial maintenance training",
+					"immersive safety induction",
+					"manufacturing new hire onboarding",
+					"safety culture",
+					"3D training simulator",
 					"digital twin",
 					"HSE prevention",
-					"operational excellence",
-					"custom business applications",
-					"AI for industry",
+					"training without stopping production",
 				];
 
 	return {

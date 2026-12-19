@@ -1,18 +1,30 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { Section } from "@/components/common/section";
+import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/reveal";
 import { cn } from "@/lib/utils";
-import { PenLine } from "lucide-react";
+import { ArrowRight, Check, PenLine, Puzzle } from "lucide-react";
 
-const steps = ["listen", "proposal", "build", "deploy"] as const;
+const steps = ["diagnosis", "framing", "build", "deploy", "followup"] as const;
 
 // Décalages verticaux façon événements posés sur un agenda
-const offsets = ["lg:mt-2", "lg:mt-10", "lg:mt-4", "lg:mt-14"] as const;
+const offsets = ["lg:mt-2", "lg:mt-10", "lg:mt-4", "lg:mt-14", "lg:mt-6"] as const;
 
-// La signature du devis se place entre le jour 2 et les itérations
+// La signature du devis se place entre le cadrage et la conception
 const SIGNATURE_BEFORE = 2;
+
+// Packs de formation par métier : volontairement sans prix (chiffrés au devis, ils évolueront).
+// Le dernier (programme site) est mis en avant.
+type Package = {
+	name: string;
+	audience: string;
+	description: string;
+	includes: string[];
+};
+const FEATURED_PACKAGE = 3;
 
 function SignatureLabel({ label }: { label: string }) {
 	return (
@@ -25,6 +37,7 @@ function SignatureLabel({ label }: { label: string }) {
 
 export function MethodSection() {
 	const t = useTranslations("method");
+	const packages = t.raw("packages.items") as Package[];
 
 	return (
 		<Section
@@ -53,7 +66,7 @@ export function MethodSection() {
 
 					{/* Vue semaine */}
 					<div
-						className="relative grid lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-border"
+						className="relative grid lg:grid-cols-5 divide-y lg:divide-y-0 lg:divide-x divide-border"
 						style={{
 							backgroundImage:
 								"repeating-linear-gradient(to bottom, transparent 0, transparent 47px, color-mix(in oklab, var(--color-border) 45%, transparent) 47px, color-mix(in oklab, var(--color-border) 45%, transparent) 48px)",
@@ -109,12 +122,87 @@ export function MethodSection() {
 
 					{/* Étiquette de signature, sous le tableau, alignée sur la ligne rouge */}
 					<div className="hidden lg:block relative border-t border-border bg-muted/40 py-3">
-						<div className="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2">
+						<div className="absolute left-[40%] -translate-x-1/2 top-1/2 -translate-y-1/2">
 							<SignatureLabel label={t("signature")} />
 						</div>
 					</div>
 				</div>
 			</Reveal>
+
+			{/* Packs de formation par métier, briques ajoutables ensuite */}
+			<div className="mt-20 md:mt-24">
+				<Reveal>
+					<div className="mb-10 text-center">
+						<h3 className="text-2xl md:text-3xl font-bold tracking-tight">{t("packages.title")}</h3>
+						<p className="mt-3 text-muted-foreground">{t("packages.subtitle")}</p>
+					</div>
+				</Reveal>
+				<div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+					{packages.map((pack, i) => {
+						const featured = i === FEATURED_PACKAGE;
+						return (
+							<Reveal key={pack.name} delay={i * 0.1} className="h-full">
+								<div
+									className={cn(
+										"relative h-full rounded-2xl border bg-card p-7 flex flex-col",
+										featured ? "border-secondary/50" : "border-border"
+									)}
+								>
+									{featured && (
+										<span className="absolute -top-3 left-7 text-[11px] font-semibold uppercase tracking-wider bg-secondary text-secondary-foreground px-3 py-1 rounded-full">
+											{t("packages.featured")}
+										</span>
+									)}
+									<p className="text-sm text-secondary">{pack.audience}</p>
+									<h4 className="mt-1 text-xl font-bold">{pack.name}</h4>
+									<p className="mt-3 text-sm text-muted-foreground leading-relaxed">{pack.description}</p>
+									<p className="mt-6 mb-3 text-xs uppercase tracking-[0.15em] text-muted-foreground">
+										{t("packages.includesLabel")}
+									</p>
+									<ul className="space-y-2.5 mb-7">
+										{pack.includes.map((line) => (
+											<li key={line} className="flex gap-2.5 text-sm">
+												<Check className="size-4 text-secondary shrink-0 mt-0.5" />
+												<span>{line}</span>
+											</li>
+										))}
+									</ul>
+									<div className="mt-auto pt-5 border-t border-border">
+										<Button variant={featured ? "default" : "outline"} className="w-full" asChild>
+											<a href="#contact">
+												{t("packages.cta")}
+												<ArrowRight className="size-4 ml-2" />
+											</a>
+										</Button>
+									</div>
+								</div>
+							</Reveal>
+						);
+					})}
+				</div>
+
+				<Reveal delay={0.15}>
+					<p className="mt-6 text-center text-sm text-muted-foreground">{t("packages.pricing")}</p>
+				</Reveal>
+
+				<Reveal delay={0.2}>
+					<div className="mt-8 rounded-2xl border border-border bg-muted/50 p-6 md:p-7 flex flex-col md:flex-row md:items-center gap-5 md:gap-8">
+						<div className="size-11 rounded-xl bg-secondary/10 flex items-center justify-center shrink-0">
+							<Puzzle className="size-5 text-secondary" />
+						</div>
+						<div className="flex-1">
+							<p className="font-semibold">{t("packages.bricksTitle")}</p>
+							<p className="mt-1 text-sm text-muted-foreground leading-relaxed">{t("packages.bricksText")}</p>
+						</div>
+						<Button variant="outline" className="w-fit shrink-0" asChild>
+							<Link href="/solutions/plateforme#pricing">
+								{t("packages.bricksCta")}
+								<ArrowRight className="size-4 ml-2" />
+							</Link>
+						</Button>
+					</div>
+				</Reveal>
+			</div>
 		</Section>
 	);
 }

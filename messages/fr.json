@@ -1,14 +1,14 @@
 {
 	"metadata": {
 		"layout": {
-			"title": "WiseTwin - Conseil & solutions digitales pour l'industrie",
-			"description": "Société de conseil et de services en développement de solutions digitales pour l'industrie : formation immersive, HSE, 3D, data & IA. Des outils sur mesure, rapides à déployer."
+			"title": "WiseTwin - Transfert de compétences industrielles",
+			"description": "WiseTwin accompagne les industriels dans le transfert de compétences en production, maintenance et sécurité : simulateurs 3D de vos installations, accueils sécurité immersifs et plateforme de suivi des formations."
 		},
 		"home": {
-			"title": "WiseTwin - Conseil & développement de solutions digitales pour l'industrie",
-			"description": "Conseil et développement de solutions digitales pour l'industrie : formation immersive, HSE, simulation 3D, data & IA, applications sur mesure. Plus de 40 solutions livrées en un an. Devis gratuit, sans engagement.",
-			"ogTitle": "WiseTwin - Solutions digitales sur mesure pour l'industrie",
-			"ogDescription": "Conseil et développement d'outils digitaux pour l'industrie : formation, HSE, 3D, data & IA. Des projets courts, des budgets maîtrisés."
+			"title": "WiseTwin - Transfert de compétences en production, maintenance et sécurité",
+			"description": "WiseTwin accompagne les industriels dans le transfert de compétences : simulateurs 3D de vos installations, accueils sécurité immersifs et suivi des formations. Opérateurs, techniciens et nouveaux arrivants autonomes plus vite, sans immobiliser vos lignes. Devis gratuit, sans engagement.",
+			"ogTitle": "WiseTwin - Vos savoir-faire industriels, transmis plus vite",
+			"ogDescription": "Simulateurs 3D, accueils sécurité immersifs et suivi des compétences pour vos équipes de production, de maintenance et de sécurité. Sans immobiliser vos lignes."
 		},
 		"platform": {
 			"title": "La plateforme LMS",
@@ -34,26 +34,25 @@
 		"contact": "Contact"
 	},
 	"nav": {
-		"expertise": "Savoir-faire",
+		"expertise": "Enjeux",
 		"tools": "Nos outils",
 		"method": "Méthode",
 		"territory": "Territoire",
 		"team": "Équipe",
-		"blog": "Blog",
+		"blog": "Actualités",
 		"contact": "Contact",
 		"quote": "Devis gratuit",
 		"allTools": "Toutes nos briques"
 	},
 	"hero": {
-		"badge": "Conseil & développement de solutions digitales pour l'industrie",
-		"titlePrefix": "Nous accélérons la\ntransformation digitale",
-		"titleHighlight": "de votre usine",
-		"subtitle": "Des outils sur mesure pour la formation, le HSE, la 3D, la data et l'IA. Pensés pour vos équipes, vos sites et vos budgets.",
+		"badge": "Transfert de compétences industrielles",
+		"titlePrefix": "Vos savoir-faire\nindustriels, transmis",
+		"titleHighlight": "plus vite, sans risque.",
+		"subtitle": "Nous accompagnons vos équipes de production, de maintenance et de sécurité : simulateurs 3D de vos installations, accueils sécurité immersifs et suivi des compétences, sans immobiliser vos lignes.",
 		"cta": "Décrivez-nous votre projet",
-		"ctaSecondary": "Nos savoir-faire",
+		"ctaSecondary": "Vos enjeux",
 		"chips": [
 			"Devis gratuit, sans engagement",
-			"+40 solutions livrées en 1 an",
 			"48h pour définir un cahier des charges"
 		],
 		"videoCaption": "WiseTrainer, notre simulateur de formation, conçu et développé par nos soins.",
@@ -68,16 +67,34 @@
 				"quality": "Contrôle qualité"
 			}
 		},
-		"proof": "Devis gratuit, sans engagement · +40 solutions livrées en 1 an",
+		"proof": "Devis gratuit, sans engagement",
 		"scroll": "Faites défiler",
 		"reveal": {
-			"title": "Derrière chaque projet, votre terrain.",
-			"subtitle": "Vos installations réelles, recréées en 3D, deviennent l'outil qui forme, sécurise et pilote."
+			"title": "Formez sur vos vraies installations.",
+			"subtitle": "Recréées en 3D, vos machines deviennent un terrain d'entraînement : on y répète gestes et procédures, sans risque et sans arrêter la production."
 		},
 		"domains": {
-			"title": "Quatre savoir-faire, une seule équipe.",
-			"note": "Votre besoin ne rentre dans aucune case ?",
-			"cta": "Décrivez-le-nous"
+			"title": "Transmettre, à chaque poste.",
+			"note": "Le tout sans immobiliser vos machines ni vos formateurs.",
+			"cta": "Parlons de vos équipes",
+			"items": {
+				"operators": {
+					"title": "Opérateurs et conducteurs",
+					"hook": "Autonomes plus vite, sur la réplique 3D de leur propre machine."
+				},
+				"maintenance": {
+					"title": "Maintenance, méthodes, process",
+					"hook": "Comprendre l'installation et répéter l'intervention avant d'y toucher."
+				},
+				"newcomers": {
+					"title": "Nouveaux arrivants",
+					"hook": "Les modes opératoires assimilés dès les premiers jours."
+				},
+				"safety": {
+					"title": "Culture sécurité",
+					"hook": "Mise en situation, repérage des risques, bons réflexes."
+				}
+			}
 		}
 	},
 	"convictions": {
@@ -152,38 +169,100 @@
 		"cta": "Décrivez-le-nous"
 	},
 	"method": {
-		"eyebrow": "Notre méthode",
-		"title": "Votre projet, posé sur le calendrier",
-		"subtitle": "Des projets courts. Des livrables rapides. La confiance avant tout.",
-		"calendarTitle": "déroulé type d'un projet WiseTwin",
+		"eyebrow": "Notre accompagnement",
+		"title": "Un accompagnement, du diagnostic au suivi",
+		"subtitle": "Nous ne livrons pas un outil pour disparaître ensuite : nous recueillons le savoir-faire de vos experts, formons vos équipes à le transmettre et restons à vos côtés pour faire évoluer le dispositif.",
+		"calendarTitle": "déroulé type d'un accompagnement WiseTwin",
 		"signature": "Signature du devis",
 		"steps": {
-			"listen": {
-				"when": "Jour 1",
-				"title": "On se rencontre",
-				"description": "Votre besoin, sur le terrain si possible. Gratuit."
+			"diagnosis": {
+				"when": "Diagnostic",
+				"title": "On vient sur le terrain",
+				"description": "Visite de site, échanges avec vos experts et vos encadrants : on repère les savoir-faire critiques, les publics à former et les situations à risque. Offert."
 			},
-			"proposal": {
-				"when": "Jour 2",
-				"title": "Cahier des charges",
-				"description": "Périmètre clair, coûts maîtrisés. Devis gratuit, sans engagement."
+			"framing": {
+				"when": "Cadrage",
+				"title": "Cahier des charges et pack",
+				"description": "En 48h : périmètre, objectifs mesurables, packs et briques adaptés. Devis gratuit, sans engagement."
 			},
 			"build": {
-				"when": "Itérations",
-				"title": "On construit",
-				"description": "Des itérations courtes, ponctuées de réunions de 15 à 30 minutes pour garder le projet aligné."
+				"when": "Conception",
+				"title": "On capte et on construit",
+				"description": "Gestes, procédures, retours d'expérience de vos anciens : tout est recueilli puis mis en 3D, en itérations courtes validées par vos équipes."
 			},
 			"deploy": {
-				"when": "Ensuite",
-				"title": "On déploie, on reste",
-				"description": "Mise en service, formation de vos équipes, évolutions à la demande."
+				"when": "Déploiement",
+				"title": "On forme vos équipes",
+				"description": "Formateurs, tuteurs et managers apprennent à animer les sessions et à piloter la plateforme. Les premières sessions se font avec nous."
+			},
+			"followup": {
+				"when": "Suivi",
+				"title": "On mesure et on fait évoluer",
+				"description": "Suivi des acquis, points réguliers, mise à jour de vos procédures et nouvelles briques quand vos besoins grandissent."
 			}
+		},
+		"packages": {
+			"title": "Des formations packagées, par métier",
+			"subtitle": "Choisissez un pack, nous l'adaptons à vos installations. Accompagnement et formation de vos équipes inclus.",
+			"includesLabel": "Exemples de contenus",
+			"featured": "Le plus complet",
+			"cta": "Demander ce pack",
+			"pricing": "Chaque pack est chiffré selon vos installations, le nombre de modules et de sites. Devis gratuit, sans engagement.",
+			"items": [
+				{
+					"name": "Pack Sécurité",
+					"audience": "Salariés, intérimaires, sous-traitants",
+					"description": "Accueil sécurité, culture sécurité et prévention, construits sur votre site et vos risques réels.",
+					"includes": [
+						"Accueil sécurité immersif de votre site",
+						"Mises en situation et repérage des risques",
+						"Modules réglementaires créés à partir de vos documents",
+						"Quiz, attestations et recyclages"
+					]
+				},
+				{
+					"name": "Pack Maintenance",
+					"audience": "Maintenance, méthodes, process",
+					"description": "Comprendre l'installation et répéter les interventions avant d'y toucher.",
+					"includes": [
+						"Simulateur 3D de vos équipements",
+						"Procédures d'intervention et de consignation",
+						"Recueil du savoir-faire de vos techniciens expérimentés",
+						"Formation de vos tuteurs"
+					]
+				},
+				{
+					"name": "Pack Production",
+					"audience": "Opérateurs et conducteurs de machines",
+					"description": "Une prise de poste plus rapide, sur la réplique 3D de leur propre machine.",
+					"includes": [
+						"Simulateur de conduite de votre installation",
+						"Modes opératoires et contrôles qualité",
+						"Parcours d'intégration des nouveaux arrivants",
+						"Formation de vos formateurs"
+					]
+				},
+				{
+					"name": "Programme site",
+					"audience": "Tout le site, sur la durée",
+					"description": "Plusieurs packs combinés et déployés avec vous, avec la plateforme pour suivre les compétences de chacun.",
+					"includes": [
+						"Diagnostic des savoir-faire critiques",
+						"Packs au choix, déployés par étapes",
+						"Plateforme de suivi des compétences",
+						"Points de suivi réguliers"
+					]
+				}
+			],
+			"bricksTitle": "Des briques à ajouter quand vous voulez",
+			"bricksText": "Ask AI, chasse aux risques, import IA de vos documents, éditeur WiseTour, SSO, API, marque blanche : activez une brique quand le besoin apparaît, retirez-la quand il disparaît. Le prix suit.",
+			"bricksCta": "Configurer la plateforme"
 		}
 	},
 	"tools": {
 		"eyebrow": "Nos produits",
 		"title": "Nos outils, nés du terrain",
-		"subtitle": "Des formations sur mesure facturées au projet. Des plateformes à l'année, que vous pilotez en autonomie.",
+		"subtitle": "Des formations sur mesure facturées au projet, pour transmettre vos savoir-faire. Des plateformes à l'année, que vous pilotez en autonomie.",
 		"platform": {
 			"tag": "La plateforme",
 			"title": "La plateforme LMS",
@@ -196,7 +275,7 @@
 			"wisetrainer": {
 				"tag": "Formation 3D",
 				"title": "WiseTrainer",
-				"description": "Vos installations recréées en simulateurs 3D immersifs. Un projet sur mesure, autonome : chez vous ou sur notre LMS.",
+				"description": "Vos installations recréées en simulateurs 3D : vos équipes y répètent gestes et procédures sans risque. Un projet sur mesure, autonome : chez vous ou sur notre LMS.",
 				"price": "5 000 à 15 000€",
 				"priceNote": "par projet, selon le chantier"
 			},
@@ -245,7 +324,7 @@
 			}
 		],
 		"ambitionLabel": "Notre ambition :",
-		"ambition": "faire du digital un réflexe du quotidien industriel, accessible à chaque site, chaque équipe, chaque budget."
+		"ambition": "que chaque savoir-faire industriel se transmette, sur chaque site, à chaque équipe, quel que soit le budget."
 	},
 	"testimonials": {
 		"eyebrow": "Ils nous font confiance",
@@ -255,7 +334,7 @@
 		"watchCta": "Lancer la vidéo",
 		"items": [
 			{
-				"quote": "Notre accueil sécurité a été digitalisé en quelques semaines. Les intérimaires sont opérationnels dès le premier jour, et le suivi est enfin traçable.",
+				"quote": "Notre accueil sécurité a été digitalisé en quelques semaines. Les intérimaires sont opérationnels dès le premier jour, et chaque passage est enfin tracé.",
 				"author": "Responsable HSE",
 				"context": "Site industriel, bassin dunkerquois"
 			},
@@ -292,8 +371,8 @@
 			"gauthier": {
 				"name": "Gauthier",
 				"pole": "Pôle Conseil",
-				"role": "Conseil & excellence opérationnelle",
-				"bio": "Accompagne les directions industrielles : diagnostic de transformation, performance industrielle et conduite du changement.",
+				"role": "Conseil & organisation",
+				"bio": "Identifie avec vous les savoir-faire critiques à transmettre, traduit vos besoins en cahier des charges et accompagne le déploiement auprès de vos équipes.",
 				"skills": [
 					"Diagnostic de transformation",
 					"Performance industrielle",
@@ -303,8 +382,8 @@
 			"manoel": {
 				"name": "Manoel",
 				"pole": "Pôle Data & IA",
-				"role": "Data, IA & logiciel",
-				"bio": "Conçoit les applications métier, les pipelines de données, les briques d'intelligence artificielle et l'infrastructure cloud de nos solutions.",
+				"role": "Plateforme, data & IA",
+				"bio": "Conçoit la plateforme qui diffuse vos formations et suit les compétences de chacun, et les outils d'IA qui transforment vos documents en formations.",
 				"skills": [
 					"Applications sur mesure",
 					"Intelligence artificielle",
@@ -314,8 +393,8 @@
 			"mickael": {
 				"name": "Mickaël",
 				"pole": "Pôle 3D & immersif",
-				"role": "3D, visualisation & simulation",
-				"bio": "Modélise vos installations et développe simulateurs, visites virtuelles et jumeaux numériques en 3D temps réel.",
+				"role": "3D & simulation",
+				"bio": "Recrée vos installations en 3D et en fait des simulateurs et des visites sécurité où vos équipes s'entraînent sans risque.",
 				"skills": [
 					"Simulateurs 3D",
 					"Visites virtuelles",
@@ -360,7 +439,7 @@
 				{
 					"tag": "Photo-réaliste",
 					"title": "WiseTour, capturé depuis vos installations",
-					"description": "Des visites 360° créées à partir de vraies photos de vos sites. Le rendu le plus fidèle possible, comme si vous y étiez.",
+					"description": "Des visites immersives construites sur un scan 3D de vos sites. Le rendu le plus fidèle possible, comme si vous y étiez.",
 					"deployment": "~1 semaine",
 					"process": "Vous avez déjà un scan (.ply, .sog, .splat) ? Chargez-le dans l'éditeur. Sinon nos techniciens capturent vos installations, ou vous filmez au smartphone et on s'occupe du reste",
 					"interaction": "Navigation libre et immersive, interaction via points d'intérêt",
@@ -403,7 +482,7 @@
 					"tag": "IA & données",
 					"title": "Ask AI, votre copilote sécurité",
 					"description": "Chasse aux risques par photo, base d'incidents interrogeable en langage naturel et rapports de prévention : l'IA de la plateforme travaille sur votre réalité terrain.",
-					"deployment": "Inclus dans la plateforme",
+					"deployment": "Activation immédiate dans la plateforme",
 					"process": "L'IA croise votre accidentologie interne, les bases publiques d'accidents et votre catalogue de formations",
 					"interaction": "Chat, analyse de photos de postes, rapports PDF datés",
 					"useCases": [
@@ -448,7 +527,7 @@
 				]
 			},
 			"tracking": {
-				"title": "Suivi & Analytics",
+				"title": "Suivi et statistiques",
 				"description": "Suivez chaque interaction de vos apprenants et prenez des décisions éclairées.",
 				"items": [
 					"Suivi détaillé par utilisateur",
@@ -458,7 +537,7 @@
 				]
 			},
 			"planning": {
-				"title": "Parcours & Planification",
+				"title": "Parcours et planification",
 				"description": "Organisez des parcours de formation complets à travers tous les formats WiseTwin.",
 				"items": [
 					"Parcours multi-formats (WiseTrainer, WiseTour, WisePaper)",
@@ -477,7 +556,7 @@
 				]
 			},
 			"exports": {
-				"title": "Export & Intégration",
+				"title": "Export et intégration",
 				"description": "Connectez WiseTwin à votre écosystème de formation existant.",
 				"items": [
 					"Import SCORM 1.2 et 2004, vidéos, PDF et liens",
@@ -652,7 +731,7 @@
 				"label": "Intégrable",
 				"shortDesc": "SCORM, xAPI, LRS",
 				"title": "S'intègre à vos outils existants",
-				"description": "Importez vos formations SCORM 1.2 et 2004 et envoyez vos données de formation en xAPI vers le LRS de votre choix (Moodle, 360Learning, Talentsoft). Pas de rupture dans votre écosystème de formation.",
+				"description": "Importez vos formations SCORM 1.2 et 2004 et envoyez vos données de formation en xAPI vers le LRS de votre choix. Pas de rupture dans votre écosystème de formation.",
 				"stats": {
 					"value1": "100%",
 					"label1": "compatible xAPI",
@@ -691,10 +770,10 @@
 		},
 		"wisetrainer": {
 			"metaTitle": "WiseTrainer - Simulateurs 3D de formation industrielle",
-			"metaDescription": "Vos installations recréées en simulateurs 3D immersifs. Un projet sur mesure entre 5 000 et 15 000€ selon le chantier. L'asset 3D vous appartient, diffusion illimitée via le LMS.",
+			"metaDescription": "Simulateurs 3D de vos installations pour former opérateurs, équipes de maintenance et nouveaux arrivants, sans arrêter la production. Un projet sur mesure entre 5 000 et 15 000€ selon le chantier. L'asset 3D vous appartient.",
 			"tag": "Formation 3D",
 			"title": "WiseTrainer",
-			"subtitle": "Vos installations recréées en simulateurs 3D immersifs. Vos équipes s'entraînent en conditions réelles, sans arrêter la production.",
+			"subtitle": "Vos installations recréées en simulateurs 3D. Vos équipes y apprennent gestes, procédures et réflexes de sécurité en conditions réelles, sans arrêter la production.",
 			"price": "5 000 à 15 000€",
 			"priceSuffix": "par projet",
 			"priceNote": "Facturé une seule fois, selon le chantier. L'asset vous appartient : exécutable, build web ou diffusion via notre LMS, au choix.",
@@ -711,7 +790,39 @@
 					"title": "Autonome et portable",
 					"description": "Exécutable Windows ou Mac, build web pour votre intranet ou votre LMS, ou hébergement sur notre plateforme : la formation tourne où vous voulez."
 				}
-			]
+			],
+			"benefits": {
+				"eyebrow": "Pour vos équipes",
+				"title": "Transmettre les savoir-faire, poste par poste",
+				"subtitle": "Un simulateur WiseTrainer répond à cinq enjeux concrets du terrain.",
+				"items": [
+					{
+						"audience": "Production",
+						"title": "Des opérateurs autonomes plus vite",
+						"description": "Opérateurs et conducteurs de machines prennent en main leur équipement sur sa réplique 3D, avant de passer sur la ligne."
+					},
+					{
+						"audience": "Maintenance, méthodes, process",
+						"title": "Comprendre avant d'intervenir",
+						"description": "Vos équipes explorent l'installation, ses organes et ses circuits, et répètent les procédures d'intervention les plus rares ou les plus critiques."
+					},
+					{
+						"audience": "Nouveaux arrivants",
+						"title": "Une intégration plus rapide",
+						"description": "Les modes opératoires s'assimilent par la pratique, de façon standardisée, quel que soit le formateur ou l'équipe."
+					},
+					{
+						"audience": "Sécurité",
+						"title": "Une culture sécurité vécue",
+						"description": "Mise en situation, identification des risques, comportements adaptés : on se trompe dans le simulateur, pas sur le terrain."
+					},
+					{
+						"audience": "Direction de site",
+						"title": "La production continue",
+						"description": "La formation ne mobilise plus vos équipements de production, ni autant de formateurs et de tuteurs."
+					}
+				]
+			}
 		},
 		"wisepaper": {
 			"metaTitle": "WisePaper - L'éditeur qui transforme vos documents en formations",
@@ -720,7 +831,7 @@
 			"title": "WisePaper",
 			"subtitle": "Importez vos PDF, Word ou PowerPoint : l'IA les transforme en formations interactives, chapitrées, avec quiz et suivi.",
 			"price": "Inclus dans la plateforme LMS",
-			"priceNote": "L'éditeur WisePaper est inclus dans le socle du LMS (1 200€/an, auteurs illimités) : créez des formations illimitées, chapitrées, avec quiz. L'import IA de vos documents existants est une brique à part (+1 200€/an, 50 imports inclus).",
+			"priceNote": "L'éditeur WisePaper est inclus dans le socle du LMS (1 200€/an, auteurs illimités) : créez des formations illimitées, chapitrées, avec quiz. L'import IA de vos documents existants est une brique à part (+600€/an, 50 imports inclus).",
 			"features": [
 				{
 					"title": "L'IA fait le travail",
@@ -742,7 +853,7 @@
 			"tag": "Accueil sécurité",
 			"title": "WiseTour",
 			"subtitle": "La visite sécurité immersive de votre site, construite sur un scan 3D de vos installations. Vos intérimaires sont opérationnels dès le premier jour.",
-			"price": "Éditeur inclus dans la plateforme LMS",
+			"price": "Éditeur disponible dans la plateforme LMS",
 			"priceNote": "Vous avez déjà un scan 3D ? Chargez-le dans l'éditeur WiseTour, brique du LMS à +900€/an. Sinon, nous scannons votre site : 10 000 à 20 000€ selon le site, facturé une seule fois.",
 			"features": [
 				{
@@ -799,7 +910,7 @@
 		"subtitle": "Valorisez votre territoire avec une carte interactive sur mesure",
 		"description": "Une plateforme cartographique pour communiquer, fédérer et valoriser votre territoire sous les axes que vous choisissez.",
 		"hero": {
-			"title": "Votre territoire,\nVotre vision",
+			"title": "Votre territoire,\nvotre vision",
 			"subtitle": "Pilotez votre stratégie de communication territoriale avec une carte interactive sur mesure",
 			"cta": "Demander un devis",
 			"eyebrow": "Plateforme · Communication",
@@ -999,11 +1110,11 @@
 			"company": "Entreprise",
 			"companyPlaceholder": "Nom de votre entreprise",
 			"subject": "Sujet",
-			"subjectPlaceholder": "Formation, HSE, 3D, application, conseil…",
+			"subjectPlaceholder": "Formation opérateurs, maintenance, accueil sécurité, conseil…",
 			"message": "Votre projet",
 			"messagePlaceholder": "Votre contexte, votre besoin, vos contraintes… quelques lignes suffisent.",
 			"send": "Envoyer ma demande",
-			"sending": "Envoi en cours...",
+			"sending": "Envoi en cours…",
 			"required": "*"
 		},
 		"success": {
@@ -1014,33 +1125,33 @@
 		"errors": {
 			"title": "Erreur",
 			"required": "Veuillez remplir tous les champs obligatoires",
-			"invalidEmail": "Veuillez entrer une adresse e-mail valide",
+			"invalidEmail": "Veuillez entrer une adresse email valide",
 			"generic": "Une erreur est survenue lors de l'envoi du message"
 		}
 	},
 	"footer": {
-		"description": "Société de conseil et de services en développement de solutions digitales pour l'industrie. Formation, HSE, 3D, data & IA : des outils sur mesure, conçus pour le terrain.",
+		"description": "WiseTwin accompagne les industriels dans le transfert de compétences en production, maintenance et sécurité : simulateurs 3D, accueils sécurité immersifs et plateforme de formation, conçus pour le terrain.",
 		"navigation": "Navigation",
 		"tools": "Nos outils",
 		"contact": "Contact",
 		"quote": "Devis gratuit",
 		"legal": "Mentions légales",
 		"privacy": "Politique de confidentialité",
-		"terms": "CGU",
+		"terms": "CGV",
 		"rights": "Tous droits réservés"
 	},
 	"blog": {
-		"title": "Blog",
-		"subtitle": "Actualités, retours d'expérience et bonnes pratiques",
+		"title": "Actualités",
+		"subtitle": "Nos projets, nos nouveautés et nos analyses sur la formation industrielle.",
 		"readMore": "Lire l'article",
-		"backToBlog": "Retour au blog",
+		"backToBlog": "Retour aux actualités",
 		"publishedOn": "Publié le",
-		"noPostsYet": "Aucun article pour le moment.",
+		"noPostsYet": "Aucune actualité pour le moment.",
 		"metadata": {
-			"title": "Blog - WiseTwin",
-			"description": "Découvrez nos articles sur la formation immersive, les jumeaux numériques et l'industrie 4.0.",
-			"ogTitle": "Blog WiseTwin",
-			"ogDescription": "Actualités et bonnes pratiques sur la formation immersive et les jumeaux numériques."
+			"title": "Actualités",
+			"description": "Nos articles sur la formation industrielle, le transfert de compétences, la sécurité et les jumeaux numériques.",
+			"ogTitle": "Actualités WiseTwin",
+			"ogDescription": "Retours d'expérience et bonnes pratiques sur la formation industrielle et le transfert de compétences."
 		}
 	}
 }

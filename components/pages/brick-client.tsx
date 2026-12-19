@@ -12,11 +12,16 @@ import {
 	ArrowRight,
 	Cuboid,
 	FileText,
+	Factory,
 	Footprints,
+	Gauge,
 	LayoutGrid,
 	Lock,
 	ScanLine,
+	ShieldCheck,
 	Upload,
+	UserPlus,
+	Wrench,
 } from "lucide-react";
 
 export type BrickKey = "wisetrainer" | "wisepaper" | "wisetour";
@@ -60,6 +65,10 @@ type BrickPath = {
 	cta: string;
 };
 const pathIcons = [Upload, ScanLine] as const;
+
+// WiseTrainer : les cinq enjeux du transfert de compétences, un public par carte
+type BrickBenefit = { audience: string; title: string; description: string };
+const benefitIcons = [Gauge, Wrench, UserPlus, ShieldCheck, Factory] as const;
 const pathHrefs = ["/solutions/plateforme", "/#contact"] as const;
 
 // Grille de plan technique, signature industrielle des pages briques
@@ -78,6 +87,11 @@ export default function BrickClient({ brick }: { brick: BrickKey }) {
 	// WiseTour : un scan existant à charger, ou un scan réalisé par nos équipes
 	const hasPaths = brick === "wisetour";
 	const paths = hasPaths ? (t.raw(`${brick}.paths.items`) as BrickPath[]) : [];
+	// WiseTrainer : à qui sert le simulateur (opérateurs, maintenance, nouveaux arrivants…)
+	const hasBenefits = brick === "wisetrainer";
+	const benefits = hasBenefits ? (t.raw(`${brick}.benefits.items`) as BrickBenefit[]) : [];
+	// Une section intermédiaire (voies ou enjeux) décale l'alternance default / muted
+	const hasIntro = hasPaths || hasBenefits;
 
 	const container = {
 		hidden: {},
@@ -266,8 +280,42 @@ export default function BrickClient({ brick }: { brick: BrickKey }) {
 				</Section>
 			)}
 
+			{/* WiseTrainer : les enjeux du transfert de compétences, par public */}
+			{hasBenefits && (
+				<Section
+					variant="muted"
+					header={{
+						eyebrow: t(`${brick}.benefits.eyebrow`),
+						title: t(`${brick}.benefits.title`),
+						description: t(`${brick}.benefits.subtitle`),
+					}}
+				>
+					<div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+						{benefits.map((benefit, i) => {
+							const BenefitIcon = benefitIcons[i] ?? Gauge;
+							return (
+								<Reveal key={benefit.title} delay={i * 0.08} className="h-full">
+									<div className="h-full bg-card border border-border rounded-2xl p-6 hover:border-secondary/40 transition-colors flex flex-col">
+										<div className="size-11 rounded-xl bg-secondary/10 flex items-center justify-center shrink-0 mb-5">
+											<BenefitIcon className="size-5 text-secondary" />
+										</div>
+										<p className="text-xs uppercase tracking-[0.15em] text-secondary mb-2">
+											{benefit.audience}
+										</p>
+										<h3 className="text-lg font-bold leading-snug mb-3">{benefit.title}</h3>
+										<p className="text-sm text-muted-foreground leading-relaxed">
+											{benefit.description}
+										</p>
+									</div>
+								</Reveal>
+							);
+						})}
+					</div>
+				</Section>
+			)}
+
 			{/* Ce que ça fait, en 3 points */}
-			<Section variant={hasPaths ? "default" : "muted"}>
+			<Section variant={hasIntro ? "default" : "muted"}>
 				<div className="grid md:grid-cols-3 gap-5">
 					{([0, 1, 2] as const).map((i) => (
 						<Reveal key={i} delay={i * 0.1} className="h-full">
@@ -294,7 +342,7 @@ export default function BrickClient({ brick }: { brick: BrickKey }) {
 			</Section>
 
 			{/* Bandeau plateforme + CTA final */}
-			<Section variant={hasPaths ? "muted" : "default"}>
+			<Section variant={hasIntro ? "muted" : "default"}>
 				<Reveal>
 					<div className="rounded-3xl border-2 border-secondary/40 bg-card p-8 md:p-12 relative overflow-hidden">
 						<div aria-hidden className="absolute inset-0" style={blueprintGrid} />

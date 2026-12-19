@@ -47,8 +47,8 @@ export function Header() {
 
 	// L'ordre suit celui des sections de la page d'accueil
 	const menuItemsBefore = [
+		{ title: t("expertise"), href: "/#enjeux" },
 		{ title: t("team"), href: "/#equipe" },
-		{ title: t("expertise"), href: "/#expertises" },
 		{ title: t("method"), href: "/#methode" },
 	];
 	const menuItemsAfter = [

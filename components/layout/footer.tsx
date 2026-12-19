@@ -10,8 +10,8 @@ export function Footer() {
 	const currentYear = new Date().getFullYear();
 
 	const navLinks = [
+		{ label: t("nav.expertise"), href: "/#enjeux" },
 		{ label: t("nav.team"), href: "/#equipe" },
-		{ label: t("nav.expertise"), href: "/#expertises" },
 		{ label: t("nav.method"), href: "/#methode" },
 		{ label: t("nav.blog"), href: "/blog" },
 	];

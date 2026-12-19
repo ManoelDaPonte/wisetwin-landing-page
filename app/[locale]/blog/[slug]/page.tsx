@@ -32,7 +32,7 @@ export async function generateMetadata({
 	if (!post) return {};
 
 	return {
-		title: `${post.title} - WiseTwin Blog`,
+		title: post.title,
 		description: post.description,
 		openGraph: {
 			title: post.title,

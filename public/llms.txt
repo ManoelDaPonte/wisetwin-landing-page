@@ -1,51 +1,80 @@
 # WiseTwin
 
-> WiseTwin is a French consulting and services firm that develops digital solutions for
-> industry. Founded by three partners with industrial backgrounds, it accelerates the
-> digital transformation of industrial companies with tailor-made tools (training, HSE,
-> 3D, data & AI) that are fast to deploy, affordable, and sized for a single site's
-> budget. It also publishes its own products: the custom trainings WiseTrainer (3D
-> simulators) and WiseTour (immersive safety inductions), billed once per project; the
-> modular LMS platform, content-agnostic, with its WisePaper and WiseTour editors, Ask AI
-> safety copilot and integration bricks (yearly subscription); and WiseAtlas (territorial communication, on quote).
+> WiseTwin helps industrial companies pass on skills and know-how to their production,
+> maintenance and safety teams. Founded by three partners with industrial backgrounds,
+> it recreates clients' real facilities in 3D and turns them into training tools:
+> WiseTrainer 3D simulators and WiseTour immersive safety inductions (custom projects
+> billed once), plus a modular LMS platform to deliver trainings and track skills
+> (yearly subscription). It also publishes WiseAtlas (territorial communication, on quote).
 
-WiseTwin's philosophy: operational excellence and industrial performance come from tools
-designed by and for the teams who use them, without disrupting their daily work. Digital must be
-accessible in price and in design time; answers should be fast, tailor-made, and sized on
-real identified needs. Projects start small: a first focused deliverable builds trust,
-then the tool grows over time. There is no rigid org chart: the team assembles on the fly
-around each client's need, across three units (Consulting / Data & AI / 3D & immersive).
-Over 40 solutions delivered in one year; a specification defined within 48 hours.
+The problem WiseTwin solves: industrial know-how is hard to pass on. Experienced staff
+retire, turnover and temporary work grow, installations are complex, and training on
+real machines ties up production equipment and trainers. WiseTwin's answer, for five
+concrete challenges:
+
+- Production operators and machine drivers: become autonomous faster, on a 3D replica
+  of their own machine
+- Maintenance, methods and process teams: understand the installation and rehearse
+  intervention procedures, including the rarest or most critical ones
+- New hires and temporary workers: faster onboarding, operating procedures learned by
+  doing, in a standardized way
+- Safety: real-life scenarios, hazard spotting and the right behaviors, so that
+  mistakes happen in the simulator, not on the shop floor
+- Site management: training without tying up production equipment or trainers
+
+Approach: tools designed by and for the teams who use them, sized for a single site's
+budget. Projects start small: a first focused deliverable builds trust, then the tool
+grows over time. There is no rigid org chart: the team assembles on the fly around
+each client's need, across three units (Consulting / Data & AI / 3D & immersive).
+A specification is defined within 48 hours.
 
 Primary language: French (site available at /fr and /en). Website: https://wisetwin.eu
 
-## Services (custom development & consulting)
+## Services (custom projects & consulting)
 
-- Training & HSE: training digitization, safety inductions, risk hunts, VR training,
-  HSE prevention plans
-- 3D, immersive & video: virtual tours, 3D simulators, digital twins, layout and flow
-  simulation, video and 3D production
-- Data, AI & software: custom business applications, artificial intelligence, UI/UX,
-  cloud engineering, production monitoring
-- Consulting & organization: transformation diagnosis, operational excellence,
-  industrial performance, change management
+- Skills transfer & HSE: 3D training simulators, immersive safety inductions, training
+  digitization, risk hunts, HSE prevention plans
+- 3D & immersive: virtual tours, digital twins, layout and flow simulation, video and
+  3D production
+- Data, AI & software: custom business applications, artificial intelligence,
+  production monitoring
+- Consulting & organization: skills and transformation diagnosis, operational
+  excellence, industrial performance, change management
 
-How it works: day 1, a free discussion (on site if possible); day 2, a specification
-with clear scope and controlled costs (free quote, no commitment); the following weeks,
-iterative development with a fast first deliverable; then deployment and ongoing
-support. Deliverables belong to the client.
+How it works, as end-to-end support in five steps: (1) diagnosis on site, free: with
+the client's experts and supervisors, WiseTwin pinpoints the critical know-how, the
+people to train and the risky situations; (2) scoping within 48 hours: specification,
+measurable goals, package and bricks (free quote, no commitment); (3) design: the
+know-how of senior staff (gestures, procedures, lessons learned) is captured and turned
+into 3D, in short iterations validated by the client's teams; (4) rollout: trainers,
+mentors and managers are trained to run sessions and steer the platform, the first
+sessions are run together; (5) follow-up: skills tracking, regular check-ins,
+procedure updates and new bricks as needs grow. Deliverables belong to the client.
+
+Packaged trainings by trade (support and team training always included, priced on
+quote according to the facilities, number of modules and sites):
+- Safety pack (employees, temp workers, subcontractors): immersive safety induction of
+  the site, real-life scenarios and hazard spotting, regulatory modules built from the
+  client's documents, quizzes, attestations and refreshers.
+- Maintenance pack (maintenance, methods, process): 3D simulator of the equipment,
+  intervention and lockout procedures, capture of senior technicians' know-how.
+- Production pack (operators and machine drivers): operation simulator, operating
+  procedures and quality checks, onboarding path for new hires.
+- Site program (the whole site, over time): several packs combined and rolled out in
+  stages, with the platform to track skills and regular follow-up.
+Bricks can be added or removed at any time; the price follows.
 
 ## Tools (born in the field)
 
 Two logics: custom trainings are projects billed once (an investment, no recurring
 cost); platforms are yearly subscriptions per site that clients run autonomously.
 
-- WiseTrainer (€5,000 to €15,000 per project, depending on scope) — the client's own
+- WiseTrainer (€5,000 to €15,000 per project, depending on scope): the client's own
   facilities recreated as immersive 3D training simulators. Billed once; the 3D asset
   belongs to the client. Standalone deliverable: Windows/Mac executable or web build
   for the client's intranet or own LMS; hosting on the WiseTwin LMS is optional, never
   required.
-- WiseTour — immersive safety induction of the client's site, built on a 3D scan
+- WiseTour: immersive safety induction of the client's site, built on a 3D scan
   (Gaussian splatting). Two ways in: a client who already has a scan (.ply, .splat,
   .ksplat, .spz, .sog or .glb files) uploads it into the WiseTour editor, an LMS brick
   at €900/yr, and adds zones, instructions, points of interest and quizzes alone;
@@ -53,7 +82,7 @@ cost); platforms are yearly subscriptions per site that clients run autonomously
   processed by WiseTwin) and delivers the tour turnkey for €10,000 to €20,000 per
   project depending on the site, billed once, the scan belonging to the client.
 - The LMS platform (from €1,200/year for the core alone; €4,800/year all included
-  excluding SSO) — the standalone, content-agnostic LMS. The core (€1,200/yr per site,
+  excluding SSO): the standalone, content-agnostic LMS. The core (€1,200/yr per site,
   unlimited learners, no commitment, free trial with 3 users and every brick) includes:
   import of SCORM 1.2 and 2004 trainings, videos, PDFs and links; catalog; training
   plans and groups; paths; automatic reminders and recertification; certificates and
@@ -76,7 +105,7 @@ cost); platforms are yearly subscriptions per site that clients run autonomously
     logo, certificate signatory).
   Full bundle: €4,800/yr for the core and every brick except SSO (€6,000/yr à la
   carte). Clients can take the LMS alone and import their own trainings.
-- WiseAtlas (on quote) — interactive map editor for territories and industrial
+- WiseAtlas (on quote): interactive map editor for territories and industrial
   infrastructure, used self-service or delivered as a turnkey project. 3D models,
   virtual tours, up-to-date data, shareable in one link.
 
@@ -84,22 +113,29 @@ cost); platforms are yearly subscriptions per site that clients run autonomously
 
 Three units; the team assembles on the fly around each project:
 
-- Gauthier — Consulting unit: transformation diagnosis, industrial performance, change
+- Gauthier: Consulting unit: transformation diagnosis, industrial performance, change
   management
-- Manoel — Data & AI unit: business applications, data pipelines, AI components, cloud
+- Manoel: Data & AI unit: business applications, data pipelines, AI components, cloud
   infrastructure
-- Mickaël — 3D & immersive unit: simulators, virtual tours, digital twins in real-time
+- Mickaël: 3D & immersive unit: simulators, virtual tours, digital twins in real-time
   3D
 
 ## Key pages
 
-- [Home (FR)](https://wisetwin.eu/fr): positioning, team, expertise, method, tools,
+- [Home (FR)](https://wisetwin.eu/fr): positioning, challenges, tools, method, team,
   contact
-- [WiseTrainer LMS (FR)](https://wisetwin.eu/fr/solutions/wisetrainer): training bricks
-  and the complete LMS platform
+- [WiseTrainer (FR)](https://wisetwin.eu/fr/solutions/wisetrainer): 3D training
+  simulators, the five skills transfer challenges
+- [WiseTour (FR)](https://wisetwin.eu/fr/solutions/wisetour): immersive safety
+  induction built on a 3D scan
+- [WisePaper (FR)](https://wisetwin.eu/fr/solutions/wisepaper): editor turning
+  documents into interactive trainings
+- [LMS platform (FR)](https://wisetwin.eu/fr/solutions/plateforme): the modular LMS,
+  its bricks and pricing configurator
 - [WiseAtlas (FR)](https://wisetwin.eu/fr/solutions/wiseatlas): interactive map for
   territories and industrial infrastructure
-- [Blog (FR)](https://wisetwin.eu/fr/blog): industrial training and digital twin insights
+- [News (FR)](https://wisetwin.eu/fr/blog): WiseTwin news, projects and insights on
+  industrial training
 - [Home (EN)](https://wisetwin.eu/en): English version of the site
 
 ## Company

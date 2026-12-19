@@ -12,7 +12,7 @@ import {
 	useScroll,
 	useTransform,
 } from "framer-motion";
-import { ArrowRight, BrainCircuit, Compass, Cuboid, GraduationCap } from "lucide-react";
+import { ArrowRight, Gauge, ShieldCheck, UserPlus, Wrench } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -20,20 +20,19 @@ const HeroCubeScene = dynamic(() => import("./hero-cube-scene"), { ssr: false })
 
 const EASE = [0.21, 0.47, 0.32, 0.98] as const;
 
-// Les 4 cartes reprennent la position des 4 fragments : arrière à gauche / à droite
-// (en haut), avant à gauche / à droite (en bas)
+// Les 4 cartes (les publics du transfert de compétences) reprennent la position des
+// 4 fragments : arrière à gauche / à droite (en haut), avant à gauche / à droite (en bas)
 const domains = [
-	{ key: "training", side: "left", icon: GraduationCap },
-	{ key: "consulting", side: "left", icon: Compass },
-	{ key: "immersive", side: "right", icon: Cuboid },
-	{ key: "software", side: "right", icon: BrainCircuit },
+	{ key: "operators", side: "left", icon: Gauge },
+	{ key: "newcomers", side: "left", icon: UserPlus },
+	{ key: "maintenance", side: "right", icon: Wrench },
+	{ key: "safety", side: "right", icon: ShieldCheck },
 ] as const;
 
 type Phase = "intro" | "reveal" | "domains" | "between";
 
 export function HeroSequence() {
 	const t = useTranslations("hero");
-	const te = useTranslations("expertises");
 	const reduceMotion = useReducedMotion();
 	const { resolvedTheme } = useTheme();
 	const ref = useRef<HTMLElement>(null);
@@ -153,7 +152,7 @@ export function HeroSequence() {
 					</p>
 				</motion.div>
 
-				{/* Temps 3 : les 4 savoir-faire, portés par les 4 fragments. Le voile assombrit
+				{/* Temps 3 : les 4 publics du transfert de compétences, portés par les 4 fragments. Le voile assombrit
 				    les côtés de la scène pour que les cartes s'en détachent. */}
 				<motion.div
 					aria-hidden
@@ -203,11 +202,11 @@ export function HeroSequence() {
 															<Icon className="size-5 md:size-6" />
 														</span>
 														<h3 className="text-base md:text-2xl font-semibold leading-tight">
-															{te(`domains.${d.key}.title`)}
+															{t(`domains.items.${d.key}.title`)}
 														</h3>
 													</div>
 													<p className="hidden md:block mt-3 text-base text-foreground/75 leading-relaxed">
-														{te(`domains.${d.key}.hook`)}
+														{t(`domains.items.${d.key}.hook`)}
 													</p>
 												</div>
 											);
@@ -232,8 +231,8 @@ export function HeroSequence() {
 				</motion.div>
 			</div>
 
-			{/* Ancre du menu « Savoir-faire » : tombe sur le temps 3 */}
-			<div id="expertises" aria-hidden className="absolute top-[66%] h-px w-px" />
+			{/* Ancre du menu « Enjeux » : tombe sur le temps 3 */}
+			<div id="enjeux" aria-hidden className="absolute top-[66%] h-px w-px" />
 		</section>
 	);
 }

@@ -63,11 +63,11 @@
         "path": "outstatic/content/posts-fr/digitaliser-vos-modes-operatoires-du-scan-360deg-a-la-simulation-physique-en-temps-reel.mdx"
       },
       "author": {
-        "name": "Équipe Wise Twin",
+        "name": "Équipe WiseTwin",
         "picture": "https://avatars.githubusercontent.com/u/170344958?v=4"
       },
       "collection": "posts-fr",
-      "description": "Toutes les procédures industrielles ne se digitalisent pas de la même façon. Derrière le mot « formation immersive » se cachent des technologies radicalement différentes — avec des compromis précis sur le réalisme, le temps de production et le budget. Voici comment nous les choisissons pour vous.",
+      "description": "Toutes les procédures industrielles ne se digitalisent pas de la même façon. Derrière le mot « formation immersive » se cachent des technologies radicalement différentes, avec des compromis précis sur le réalisme, le temps de production et le budget. Voici comment nous les choisissons pour vous.",
       "image": "/posts/formation-bras-robotise-g4OT.png",
       "publishedAt": "2026-05-15T11:36:56.484Z",
       "slug": "digitaliser-vos-modes-operatoires-du-scan-360deg-a-la-simulation-physique-en-temps-reel",
@@ -103,7 +103,7 @@
         "picture": "https://avatars.githubusercontent.com/u/170344958?v=4"
       },
       "collection": "posts-fr",
-      "description": "95% de rétention en sortie de simulateur, 67% à J+60 sans intervention. La courbe de l'oubli est documentée depuis 1885, voici comment Wise Twin la contrecarre avec une architecture LMS pensée pour l'industrie.",
+      "description": "95% de rétention en sortie de simulateur, 67% à J+60 sans intervention. La courbe de l'oubli est documentée depuis 1885, voici comment WiseTwin la contrecarre avec une architecture LMS pensée pour l'industrie.",
       "image": "/posts/lms-dashboard-analytics-k5Nj.png",
       "publishedAt": "2026-05-28T11:52:54.127Z",
       "slug": "formation-industrielle-pourquoi-vos-operateurs-oublient-tout-et-comment-l-eviter",
@@ -121,7 +121,7 @@
         "picture": "https://avatars.githubusercontent.com/u/170344958?v=4"
       },
       "collection": "posts-fr",
-      "description": "Wise Twin est une plateforme HSE tout-en-un qui prolonge le DUERP au-delà de sa simple rédaction. Elle centralise trois fonctions : la détection des risques professionnels par analyse IA de photos d'atelier, la montée en compétence des équipes via un LMS intégré, et une assistance quotidienne par IA qui propose des plans de prévention à partir de l'accidentologie interne et externe. Objectif : faire du document unique un véritable outil de management de la prévention, traçable et réévalué en continu.",
+      "description": "WiseTwin est une plateforme HSE tout-en-un qui prolonge le DUERP au-delà de sa simple rédaction. Elle centralise trois fonctions : la détection des risques professionnels par analyse IA de photos d'atelier, la montée en compétence des équipes via un LMS intégré, et une assistance quotidienne par IA qui propose des plans de prévention à partir de l'accidentologie interne et externe. Objectif : faire du document unique un véritable outil de management de la prévention, traçable et réévalué en continu.",
       "image": "/posts/duerp-alimente-quotidiennement-U1ND.png",
       "publishedAt": "2026-06-17T13:49:39.291Z",
       "slug": "votre-duerp-est-redige-et-si-la-vraie-prevention-commencait-maintenant",

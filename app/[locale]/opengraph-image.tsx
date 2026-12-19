@@ -55,8 +55,8 @@ export default function OgImage({
 						}}
 					>
 						{isEn
-							? "Immersive digital twins for industrial training"
-							: "Jumeaux numériques immersifs pour la formation industrielle"}
+							? "Your industrial know-how, passed on faster and risk-free"
+							: "Vos savoir-faire industriels, transmis plus vite et sans risque"}
 					</div>
 					<div
 						style={{
