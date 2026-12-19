@@ -256,7 +256,8 @@
 			],
 			"bricksTitle": "Des briques à ajouter quand vous voulez",
 			"bricksText": "Ask AI, chasse aux risques, import IA de vos documents, éditeur WiseTour, SSO, API, marque blanche : activez une brique quand le besoin apparaît, retirez-la quand il disparaît. Le prix suit.",
-			"bricksCta": "Configurer la plateforme"
+			"bricksCta": "Configurer la plateforme",
+			"clientsLabel": "Ils l'ont choisi"
 		}
 	},
 	"tools": {

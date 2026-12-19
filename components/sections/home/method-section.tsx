@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { Section } from "@/components/common/section";
 import { Button } from "@/components/ui/button";
@@ -25,6 +26,28 @@ type Package = {
 	includes: string[];
 };
 const FEATURED_PACKAGE = 3;
+
+// Visuel de chaque pack (même ordre que method.packages.items) : Sécurité, Maintenance,
+// Production, Programme site. Production est une illustration provisoire, à remplacer par
+// une capture de simulateur.
+const packImages = [
+	"/image/packs/securite.webp",
+	"/image/packs/maintenance.webp",
+	"/image/packs/production.webp",
+	"/image/packs/programme-site.webp",
+] as const;
+
+// Références clients par pack (même ordre). Les packs sans référence n'affichent rien.
+type Client = { name: string; logo: string; className?: string };
+const packClients: Client[][] = [
+	[
+		{ name: "AGC", logo: "/logos/AGC_Logo.svg" },
+		{ name: "Exotec", logo: "/logos/exotec-logo.svg", className: "h-4" },
+	],
+	[],
+	[],
+	[{ name: "AFPA", logo: "/logos/afpa-seeklogo.svg", className: "h-7" }],
+];
 
 function SignatureLabel({ label }: { label: string }) {
 	return (
@@ -144,36 +167,69 @@ export function MethodSection() {
 							<Reveal key={pack.name} delay={i * 0.1} className="h-full">
 								<div
 									className={cn(
-										"relative h-full rounded-2xl border bg-card p-7 flex flex-col",
+										"relative h-full rounded-2xl border bg-card flex flex-col",
 										featured ? "border-secondary/50" : "border-border"
 									)}
 								>
+									<div className="relative aspect-[16/10] overflow-hidden rounded-t-2xl bg-muted">
+										<Image
+											src={packImages[i]}
+											alt={pack.name}
+											fill
+											className="object-cover"
+											sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
+										/>
+									</div>
 									{featured && (
-										<span className="absolute -top-3 left-7 text-[11px] font-semibold uppercase tracking-wider bg-secondary text-secondary-foreground px-3 py-1 rounded-full">
+										<span className="absolute -top-3 left-7 z-10 text-[11px] font-semibold uppercase tracking-wider bg-secondary text-secondary-foreground px-3 py-1 rounded-full">
 											{t("packages.featured")}
 										</span>
 									)}
-									<p className="text-sm text-secondary">{pack.audience}</p>
-									<h4 className="mt-1 text-xl font-bold">{pack.name}</h4>
-									<p className="mt-3 text-sm text-muted-foreground leading-relaxed">{pack.description}</p>
-									<p className="mt-6 mb-3 text-xs uppercase tracking-[0.15em] text-muted-foreground">
-										{t("packages.includesLabel")}
-									</p>
-									<ul className="space-y-2.5 mb-7">
-										{pack.includes.map((line) => (
-											<li key={line} className="flex gap-2.5 text-sm">
-												<Check className="size-4 text-secondary shrink-0 mt-0.5" />
-												<span>{line}</span>
-											</li>
-										))}
-									</ul>
-									<div className="mt-auto pt-5 border-t border-border">
-										<Button variant={featured ? "default" : "outline"} className="w-full" asChild>
-											<a href="#contact">
-												{t("packages.cta")}
-												<ArrowRight className="size-4 ml-2" />
-											</a>
-										</Button>
+									<div className="flex-1 flex flex-col p-7">
+										<p className="text-sm text-secondary">{pack.audience}</p>
+										<h4 className="mt-1 text-xl font-bold">{pack.name}</h4>
+										<p className="mt-3 text-sm text-muted-foreground leading-relaxed">{pack.description}</p>
+										<p className="mt-6 mb-3 text-xs uppercase tracking-[0.15em] text-muted-foreground">
+											{t("packages.includesLabel")}
+										</p>
+										<ul className="space-y-2.5 mb-7">
+											{pack.includes.map((line) => (
+												<li key={line} className="flex gap-2.5 text-sm">
+													<Check className="size-4 text-secondary shrink-0 mt-0.5" />
+													<span>{line}</span>
+												</li>
+											))}
+										</ul>
+										<div className="mt-auto pt-5 border-t border-border">
+											{packClients[i]?.length > 0 && (
+												<div className="mb-5">
+													<p className="mb-3 text-xs uppercase tracking-[0.15em] text-muted-foreground">
+														{t("packages.clientsLabel")}
+													</p>
+													<div className="flex items-center gap-6">
+														{packClients[i].map((client) => (
+															<Image
+																key={client.name}
+																src={client.logo}
+																alt={client.name}
+																width={120}
+																height={40}
+																className={cn(
+																	"h-6 w-auto object-contain opacity-80 dark:brightness-0 dark:invert",
+																	client.className
+																)}
+															/>
+														))}
+													</div>
+												</div>
+											)}
+											<Button variant={featured ? "default" : "outline"} className="w-full" asChild>
+												<a href="#contact">
+													{t("packages.cta")}
+													<ArrowRight className="size-4 ml-2" />
+												</a>
+											</Button>
+									</div>
 									</div>
 								</div>
 							</Reveal>

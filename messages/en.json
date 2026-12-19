@@ -256,7 +256,8 @@
 			],
 			"bricksTitle": "Bricks to add whenever you want",
 			"bricksText": "Ask AI, risk hunt, AI import of your documents, WiseTour editor, SSO, API, white label: turn a brick on when the need appears, off when it goes away. The price follows.",
-			"bricksCta": "Configure the platform"
+			"bricksCta": "Configure the platform",
+			"clientsLabel": "They chose it"
 		}
 	},
 	"tools": {
