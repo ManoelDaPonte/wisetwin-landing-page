@@ -233,7 +233,7 @@
 				},
 				{
 					"name": "Pack Production",
-					"audience": "Opérateurs et conducteurs de machines",
+					"audience": "Opérateurs et conducteurs",
 					"description": "Une prise de poste plus rapide, sur la réplique 3D de leur propre machine.",
 					"includes": [
 						"Simulateur de conduite de votre installation",
@@ -1073,17 +1073,17 @@
 				"gauthier": {
 					"name": "Gauthier",
 					"pole": "Pôle Conseil",
-					"domains": "Conseil, organisation & excellence opérationnelle"
+					"domains": "Diagnostic, choix des packs et déploiement auprès de vos équipes"
 				},
 				"manoel": {
 					"name": "Manoel",
 					"pole": "Pôle Data & IA",
-					"domains": "Applications, data, IA & cloud"
+					"domains": "Plateforme de formation, suivi des compétences, IA et intégrations"
 				},
 				"mickael": {
 					"name": "Mickaël",
 					"pole": "Pôle 3D & immersif",
-					"domains": "3D, formation immersive & HSE"
+					"domains": "Simulateurs 3D, accueils sécurité et visites immersives de votre site"
 				}
 			}
 		},
@@ -1110,7 +1110,7 @@
 			"company": "Entreprise",
 			"companyPlaceholder": "Nom de votre entreprise",
 			"subject": "Sujet",
-			"subjectPlaceholder": "Formation opérateurs, maintenance, accueil sécurité, conseil…",
+			"subjectPlaceholder": "Pack sécurité, maintenance, production, plateforme…",
 			"message": "Votre projet",
 			"messagePlaceholder": "Votre contexte, votre besoin, vos contraintes… quelques lignes suffisent.",
 			"send": "Envoyer ma demande",

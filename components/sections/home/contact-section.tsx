@@ -313,7 +313,7 @@ export function ContactSection() {
 															{t(`interlocutor.poles.${pole}.pole`)}
 														</span>
 													</span>
-													<span className="block text-xs text-muted-foreground mt-0.5 truncate">
+													<span className="block text-xs text-muted-foreground mt-0.5 leading-snug">
 														{t(`interlocutor.poles.${pole}.domains`)}
 													</span>
 												</span>

@@ -1073,17 +1073,17 @@
 				"gauthier": {
 					"name": "Gauthier",
 					"pole": "Consulting unit",
-					"domains": "Consulting, organization & operational excellence"
+					"domains": "Diagnosis, choice of packs and rollout with your teams"
 				},
 				"manoel": {
 					"name": "Manoel",
 					"pole": "Data & AI unit",
-					"domains": "Applications, data, AI & cloud"
+					"domains": "Training platform, skills tracking, AI and integrations"
 				},
 				"mickael": {
 					"name": "Mickaël",
 					"pole": "3D & immersive unit",
-					"domains": "3D, immersive training & HSE"
+					"domains": "3D simulators, safety inductions and immersive tours of your site"
 				}
 			}
 		},
@@ -1110,7 +1110,7 @@
 			"company": "Company",
 			"companyPlaceholder": "Your company name",
 			"subject": "Subject",
-			"subjectPlaceholder": "Operator training, maintenance, safety induction, consulting…",
+			"subjectPlaceholder": "Safety, maintenance or production pack, platform…",
 			"message": "Your project",
 			"messagePlaceholder": "Your context, your need, your constraints… a few lines are enough.",
 			"send": "Send my request",
