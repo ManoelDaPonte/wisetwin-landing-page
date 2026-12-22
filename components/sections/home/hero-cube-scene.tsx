@@ -30,6 +30,19 @@ const T = {
 	cam2: [0.62, 0.86],
 } as const;
 
+// Teintes du cube par thème : anthracite en sombre, aluminium clair en clair
+// (l'arête cyan est assombrie en clair pour rester lisible sur fond blanc)
+const CUBE_COLORS = {
+	dark: { shell: "#2c3848", edge: "#00C7FF", metalness: 0.3, glow: 0 },
+	light: { shell: "#eef3f8", edge: "#0094c2", metalness: 0.1, glow: 0.38 },
+} as const;
+
+// Rotation du cube sur la première moitié de la séquence : pilotée par le scroll,
+// jamais par le temps (au repos le cube est parfaitement immobile)
+const SPIN_START = 0.6;
+const SPIN_TURN = Math.PI;
+const SPIN_RANGE = [0, 0.5] as const;
+
 const clamp01 = (x: number) => Math.min(Math.max(x, 0), 1);
 const range = (p: number, [a, b]: readonly [number, number]) => clamp01((p - a) / (b - a));
 const ease = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
@@ -127,7 +140,6 @@ function CubeSequence({
 }) {
 	const { camera, size } = useThree();
 	const p = useRef(0);
-	const spinY = useRef(0.6);
 	const parallax = useRef(new THREE.Vector2());
 	const reveal = useRef(0);
 	const cubeGroup = useRef<THREE.Group>(null);
@@ -151,9 +163,13 @@ function CubeSequence({
 	const geometry = useMemo(() => new THREE.BoxGeometry(FRAGMENT, FRAGMENT, FRAGMENT), []);
 	const edges = useMemo(() => new THREE.EdgesGeometry(geometry), [geometry]);
 	const materials = useMemo(() => {
+		const colors = CUBE_COLORS[theme];
 		const shell = new THREE.MeshPhysicalMaterial({
-			color: "#2c3848",
-			metalness: 0.3,
+			color: colors.shell,
+			metalness: colors.metalness,
+			// en clair, une légère émission relève les faces à l'ombre (sinon le cube vire au gris)
+			emissive: colors.shell,
+			emissiveIntensity: colors.glow,
 			roughness: 0.28,
 			envMapIntensity: 1.8,
 			clearcoat: 1,
@@ -163,11 +179,11 @@ function CubeSequence({
 		return {
 			shell,
 			anchor: shell.clone(),
-			edge: new THREE.LineBasicMaterial({ color: "#00C7FF", transparent: true, opacity: 0.6 }),
-			anchorEdge: new THREE.LineBasicMaterial({ color: "#00C7FF", transparent: true, opacity: 0.6 }),
+			edge: new THREE.LineBasicMaterial({ color: colors.edge, transparent: true, opacity: 0.6 }),
+			anchorEdge: new THREE.LineBasicMaterial({ color: colors.edge, transparent: true, opacity: 0.6 }),
 			core: new THREE.MeshBasicMaterial({ color: "#00C7FF", transparent: true, opacity: 0 }),
 		};
-	}, []);
+	}, [theme]);
 
 	useEffect(
 		() => () => {
@@ -190,12 +206,13 @@ function CubeSequence({
 		const anchorsMove = ease(range(P, T.anchors));
 		const anchorsIn = range(P, T.anchorsIn);
 
-		// Cube : décalé à droite du titre au repos, recentré en grandissant
+		// Cube : décalé à droite du titre au repos, recentré en grandissant. Aucune
+		// animation autonome : sans scroll il ne bouge pas, sinon les visiteurs
+		// attendent qu'il se passe quelque chose au lieu de scroller.
 		const g = cubeGroup.current;
 		if (g) {
-			spinY.current += delta * 0.35 * (1 - 0.8 * explode);
-			g.position.set(portrait ? 0 : 2.4 * (1 - grow), (portrait ? 1.3 : 0) * (1 - grow) + Math.sin(t * 0.8) * 0.06 * (1 - grow), 0);
-			g.rotation.set(0.42, spinY.current, 0);
+			g.position.set(portrait ? 0 : 2.4 * (1 - grow), (portrait ? 1.3 : 0) * (1 - grow), 0);
+			g.rotation.set(0.42, SPIN_START + SPIN_TURN * range(P, SPIN_RANGE), 0);
 			g.scale.setScalar(1 + 0.3 * grow);
 			g.updateMatrixWorld();
 		}
@@ -251,8 +268,10 @@ function CubeSequence({
 		scratch.cam.copy(CAMERA.k0).lerp(CAMERA.k1, c1).lerp(CAMERA.k2, c2).multiplyScalar(distance);
 		parallax.current.x = THREE.MathUtils.damp(parallax.current.x, state.pointer.x, 3, delta);
 		parallax.current.y = THREE.MathUtils.damp(parallax.current.y, state.pointer.y, 3, delta);
-		scratch.cam.x += parallax.current.x * 0.4;
-		scratch.cam.y += parallax.current.y * 0.25;
+		// la parallaxe souris ne s'active qu'une fois la séquence lancée
+		const parallaxLevel = range(P, T.grow);
+		scratch.cam.x += parallax.current.x * 0.4 * parallaxLevel;
+		scratch.cam.y += parallax.current.y * 0.25 * parallaxLevel;
 		camera.position.copy(scratch.cam);
 		scratch.look.copy(CAMERA.l0).lerp(CAMERA.l1, c1).lerp(CAMERA.l2, c2);
 		camera.lookAt(scratch.look);
